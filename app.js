@@ -1253,7 +1253,7 @@ if(action==='free'){return launchFree(freeType)}
 if(action==='free-game'){syncSetup();freeType=id;config.games=[id];document.querySelectorAll('[data-action="free-game"]').forEach(b=>{b.classList.toggle('active',b.dataset.id===id);b.setAttribute('aria-pressed',String(b.dataset.id===id))});persistUI();return}
 if(action==='multi'){syncSetup();multiEnabled=id==='group';if(multiEnabled&&config.players.length<2)config.players=['اللاعب 1','اللاعب 2'];return render({preserveScroll:true})}
 if(action==='quick')return launchFree(id);
-if(action==='set-level'){config.level=Number(id);el.closest('details').open=false;let chosen=document.querySelector('#current-level');if(chosen)chosen.textContent=['','سهل','متوسط','صعب'][config.level];persistUI();return}
+if(action==='set-level'){config.level=Number(id);const details=el.closest('details');details.querySelectorAll('[data-action="set-level"]').forEach(b=>{const selected=Number(b.dataset.id)===config.level;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected))});details.open=false;let chosen=document.querySelector('#current-level');if(chosen)chosen.textContent=['كل المستويات','سهل','متوسط','صعب'][config.level];persistUI();return}
 if(action==='continue'){view='play';session.finished?view='board':null;return render()}
 if(action==='board'){if(session){clearClock();session.running=false;save();view='board';render()}return}
 if(action==='mode'){syncSetup();config.mode=id;config.players=id==='teams'?['الفريق الأول','الفريق الثاني']:['اللاعب 1','اللاعب 2'];return render({preserveScroll:true})}
