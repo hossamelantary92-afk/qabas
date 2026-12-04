@@ -10,7 +10,8 @@
     "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration. 2026-12-04: 9 places questions checked against retrieved Saudipedia, UNESCO, Punjab Auqaf, mosque and university source excerpts; l24 deferred for more specific non-PDF evidence. 2026-12-04: 8 hadith records checked against retrieved source text, two quotations corrected. Bukhari 2732 unavailable; c44 deferred. 2026-12-04: 6 records checked against retrieved Bukhari texts and Dorar reproductions of Muslim narrations; alternate evidence recorded. 2026-12-04: 5 records checked against retrieved hadith texts; supporting references added for c13 and c66. r58 and c44 deferred pending explicit supporting details. 2026-12-04: 4 records checked against retrieved Dorar Bukhari reproduction, Quran juz indices and Ibn Baz fatwa. c31 remains pending until explicit exoneration passage is inspected. 2026-12-04: 9 additional actual app question/answer comparisons against retrieved texts; p39 deferred for wording refinement. 2026-12-04: nine further question-answer checks, with five app record edits for wording or references. 2026-12-04: five additional question-answer checks; corrected source attribution, qualified two prompts and distinguished historical reports and fiqh from primary hadith. 2026-12-04: final nine active question-answer checks, including clarified prompts and evidence; 600 active records now marked live_text_checked. This does not certify distractors, difficulty, all alternative citations, or deployment. Prayer counts checked via secondary quotation of consensus. 2026-12-04: eight new questions authored after retrieval of eight Arabic Quran passages; not a blanket certification of legacy records. 2026-12-04: 12 newly authored questions compared with retrieved Arabic passages in Luqman 12–15, Al-Isra 23–27, Al-Furqan 64–67. 2026-12-04: ten new prophet story questions checked against retrieved Quran passages 28:23–28, 18:61,71,79,82 and 12:76. 2026-12-04: ten new prophet story questions checked against directly retrieved Arabic Quran verses 2:260,21:58,11:40,44,12:47–49,27:28,35. 2026-12-04: ten new questions checked against retrieved verses 38:44,19:3,5,11,3:49,26:149,155,11:88. 2026-12-04: eleven new questions checked against directly retrieved Quran verses 20:90,91,94; 12:83,87; 37:102,107; 11:81; 38:26; 34:11. 2026-12-04: eight newly authored questions compared with Arabic verses retrieved in this turn: 37:143–144,38:34,27:19,12:93,11:46,19:31,26:128–130. 2026-12-04: eight companion questions supported by retrieved Bukhari 3781,3811,3820 and Muslim 2473a passages. 2026-12-04: batch 9 six questions checked against retrieved Bukhari 3808–3810,3812–3813; older records not reverified in this batch. 2026-12-04: batch 10 seven questions checked against Arabic text of Bukhari 101,1466,324,2760 and Muslim 2450a,2452. Legacy verification labels not independently validated. 2026-12-04: batch 11 eight questions compared against retrieved Bukhari 3661,3674,3701. Corrected c66 to Bukhari 3702. Prior batches not independently reverified. Batch 12: Arabic text of Bukhari 3730,3749,3750,3751 inspected; c96 wording corrected against 3674; c66 reference confirmed against 3702. Legacy records not independently reverified.",
     "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed. Six further substitutions prioritize historical significance and Arab heritage while retaining 50 questions.",
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
-    "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check."
+    "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check.",
+    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -18,9 +19,9 @@
     "withheld_pending_review": "Question excluded from the active library due to unresolved issues."
   },
   "counts": {
-    "source_directly_cross_checked_in_this_audit": 853,
+    "source_directly_cross_checked_in_this_audit": 839,
     "withheld_pending_review": 2,
-    "source_identified_not_independently_cross_checked": 32
+    "source_identified_not_independently_cross_checked": 46
   },
   "records": [
     {
@@ -1554,16 +1555,16 @@
       "id": "x06",
       "category": "correct",
       "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الإخلاص، الآية 1؛ https://quran.com/112/1",
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 39/53؛ https://quran.com/39/53",
       "evidence": {
-        "label": "Quran 112/1 — directly reviewed 2026-11-11",
-        "url": "https://quran.com/112/1"
+        "url": "https://quran.com/39/53",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Question and answer compared with retrieved Arabic Quran verse and context where needed; distractors and difficulty not independently reviewed in this batch."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -2276,16 +2277,16 @@
       "id": "x11",
       "category": "correct",
       "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "المصحف الشريف، سور البقرة والفلق؛ https://quran.com/2/282",
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 3/159؛ https://quran.com/3/159",
       "evidence": {
-        "url": "https://quran.com/2",
-        "label": "Related specific passage, but full comparative claim still requires independent corroboration"
+        "url": "https://quran.com/3/159",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -2309,16 +2310,16 @@
       "id": "x13",
       "category": "correct",
       "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة المسد، الآية 1؛ https://quran.com/111/1",
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 49/11؛ https://quran.com/49/11",
       "evidence": {
-        "label": "Quran 111/1 — primary text checked Nov 11 2026",
-        "url": "https://quran.com/111/1"
+        "url": "https://quran.com/49/11",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Question and answer compared with retrieved Arabic Quran verse and context where needed; distractors and difficulty not independently reviewed in this batch."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -2998,16 +2999,16 @@
       "id": "x16",
       "category": "correct",
       "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة القصص، الآية 76؛ https://quran.com/28/76",
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 17/23؛ https://quran.com/17/23",
       "evidence": {
-        "label": "Quran 28/76 — primary text checked Nov 11 2026",
-        "url": "https://quran.com/28/76"
+        "url": "https://quran.com/17/23",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -3712,33 +3713,33 @@
     {
       "id": "x21",
       "category": "correct",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة البقرة، الآيات 67–73؛ https://quran.com/2/67",
+      "difficulty": 2,
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 5/8؛ https://quran.com/5/8",
       "evidence": {
-        "label": "Quran 2/67 — source mapped and answer checked in 2026-11-11 editorial audit",
-        "url": "https://quran.com/2/67"
+        "url": "https://quran.com/5/8",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
       "id": "x22",
       "category": "correct",
       "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الأنعام، الآية 74؛ https://quran.com/6/74",
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 49/12؛ https://quran.com/49/12",
       "evidence": {
-        "label": "Quran 6/74 — source mapped and answer checked in 2026-11-11 editorial audit",
-        "url": "https://quran.com/6/74"
+        "url": "https://quran.com/49/12",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -3760,17 +3761,17 @@
     {
       "id": "x24",
       "category": "correct",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة العصر، الآية 1؛ https://quran.com/103/1",
+      "difficulty": 1,
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 2/264؛ https://quran.com/2/264",
       "evidence": {
-        "label": "Quran 103/1 — source mapped and answer checked in 2026-11-11 editorial audit",
-        "url": "https://quran.com/103/1"
+        "url": "https://quran.com/2/264",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -5155,17 +5156,17 @@
     {
       "id": "x31",
       "category": "correct",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة العنكبوت، الآية 41؛ https://quran.com/29/41",
+      "difficulty": 2,
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 17/36؛ https://quran.com/17/36",
       "evidence": {
-        "label": "Question x31 — documented primary text check on 2026-11-11",
-        "url": "https://quran.com/29/41"
+        "url": "https://quran.com/17/36",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -5883,17 +5884,17 @@
     {
       "id": "x36",
       "category": "correct",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة التين، الآية 1؛ https://quran.com/95/1",
+      "difficulty": 2,
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 49/13؛ https://quran.com/49/13",
       "evidence": {
-        "label": "Question x36 — documented primary text check on 2026-11-11",
-        "url": "https://quran.com/95/1"
+        "url": "https://quran.com/49/13",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -6594,17 +6595,17 @@
     {
       "id": "x41",
       "category": "correct",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة القيامة، الآية 1؛ https://quran.com/75/1",
+      "difficulty": 2,
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 42/40؛ https://quran.com/42/40",
       "evidence": {
-        "label": "Al-Qiyamah 75:1 confirms the opening wording.",
-        "url": "https://quran.com/75/1"
+        "url": "https://quran.com/42/40",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Question, answer, cited verse and existing distractors reviewed."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -7345,17 +7346,17 @@
     {
       "id": "x48",
       "category": "correct",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "المصحف الشريف، سورة القمر؛ https://quran.com/al-qamar/1",
+      "difficulty": 1,
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 1/5؛ https://quran.com/1/5",
       "evidence": {
-        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
-        "url": "https://quran.com/al-qamar/1"
+        "url": "https://quran.com/1/5",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -8744,16 +8745,16 @@
       "id": "x57",
       "category": "correct",
       "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة ق، الآية 1؛ https://quran.com/50/1",
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 49/12؛ https://quran.com/49/12",
       "evidence": {
-        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
-        "url": "https://quran.com/50/1"
+        "url": "https://quran.com/49/12",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -9552,16 +9553,16 @@
       "id": "x61",
       "category": "correct",
       "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الفجر، الآية 1؛ https://quran.com/89/1",
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 49/10؛ https://quran.com/49/10",
       "evidence": {
-        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
-        "url": "https://quran.com/89/1"
+        "url": "https://quran.com/49/10",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
@@ -9599,17 +9600,17 @@
     {
       "id": "x64",
       "category": "correct",
-      "difficulty": 3,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الحاقة، الآية 1؛ https://quran.com/69/1",
+      "difficulty": 2,
+      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، 17/34؛ https://quran.com/17/34",
       "evidence": {
-        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
-        "url": "https://quran.com/69/1"
+        "url": "https://quran.com/17/34",
+        "label": "Quran reference identified"
       },
       "verification_detail": {
-        "level": "live_text_checked",
+        "level": "editorial_mapping_pending_independent_text_check",
         "review_date": "2026-12-04",
-        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
+        "scope": "Correct-information reconstruction; independent passage check pending."
       }
     },
     {
