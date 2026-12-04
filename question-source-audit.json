@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -227,6 +227,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 3653: Abu Bakr accompanying the Prophet in the cave",
         "url": "https://sunnah.com/bukhari:3653"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Arabic hadith text retrieved and compared with question and answer at https://sunnah.com/bukhari:3653; alternative citations and distractors not independently checked."
       }
     },
     {
@@ -311,6 +316,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 8 — five pillars of Islam",
         "url": "https://sunnah.com/bukhari:8"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Arabic hadith text retrieved and compared with question and answer at https://sunnah.com/bukhari:8; alternative citations and distractors not independently checked."
       }
     },
     {
@@ -461,6 +471,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 1 — actions are by intentions",
         "url": "https://sunnah.com/bukhari:1"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Arabic hadith text retrieved and compared with question and answer at https://sunnah.com/bukhari:1; alternative citations and distractors not independently checked."
       }
     },
     {
@@ -472,6 +487,11 @@
       "evidence": {
         "label": "Sahih Muslim 55a — religion is sincere counsel",
         "url": "https://sunnah.com/muslim:55a"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Arabic hadith text retrieved and compared with question and answer at https://sunnah.com/muslim:55a; alternative citations and distractors not independently checked."
       }
     },
     {
@@ -483,6 +503,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 13 — love for one's brother",
         "url": "https://sunnah.com/bukhari:13"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Arabic hadith text retrieved and compared with question and answer at https://sunnah.com/bukhari:13; alternative citations and distractors not independently checked."
       }
     },
     {
@@ -494,6 +519,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 10 — the tongue and hands",
         "url": "https://sunnah.com/bukhari:10"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Arabic hadith text retrieved and compared with question and answer at https://sunnah.com/bukhari:10; alternative citations and distractors not independently checked."
       }
     },
     {
@@ -505,6 +535,11 @@
       "evidence": {
         "label": "Sahih Muslim 223 — purification is half of faith",
         "url": "https://sunnah.com/muslim:223"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Arabic hadith text retrieved and compared with question and answer at https://sunnah.com/muslim:223; alternative citations and distractors not independently checked."
       }
     },
     {
@@ -1604,6 +1639,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 3744 — Abu Ubaidah called the trustworthy man of this ummah",
         "url": "https://sunnah.com/bukhari:3744"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Arabic hadith text retrieved and compared with question and answer at https://sunnah.com/bukhari:3744; alternative citations and distractors not independently checked."
       }
     },
     {
@@ -1626,6 +1666,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 6038 — Anas served ten years",
         "url": "https://sunnah.com/bukhari:6038"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Arabic hadith text retrieved and compared with question and answer at https://sunnah.com/bukhari:6038; alternative citations and distractors not independently checked."
       }
     },
     {
