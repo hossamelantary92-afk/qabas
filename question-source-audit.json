@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -5899,12 +5899,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الدخان، الآية 3؛ https://quran.com/44/3",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "44:3 confirms the quoted blessed-night wording.",
         "url": "https://quran.com/44/3"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -5944,12 +5945,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الحديد، الآية 1؛ https://quran.com/57/1",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "57:1 confirms the opening phrase.",
         "url": "https://quran.com/57/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -5959,12 +5961,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة غافر، الآية 1؛ https://quran.com/40/1",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "40:1 confirms the opening letters Ha Mim.",
         "url": "https://quran.com/40/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6097,12 +6100,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البلد، الآية 8؛ https://quran.com/90/8",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "90:8 confirms the quoted phrase.",
         "url": "https://quran.com/90/8"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6112,12 +6116,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة العاديات، الآية 1؛ https://quran.com/100/1",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "100:1 confirms the opening.",
         "url": "https://quran.com/100/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6127,12 +6132,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الطارق، الآية 1؛ https://quran.com/86/1",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "86:1 confirms the opening oath.",
         "url": "https://quran.com/86/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6157,12 +6163,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة عبس، الآية 1؛ https://quran.com/80/1",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "80:1 confirms the opening.",
         "url": "https://quran.com/80/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6425,12 +6432,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة القدر، الآية 5؛ https://quran.com/97/5",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "97:5 confirms the final verse wording.",
         "url": "https://quran.com/97/5"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6495,12 +6503,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "الفرقان 38؛ ق 12؛ https://quran.com/25/38",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "25:38 explicitly mentions companions of al-Rass.",
         "url": "https://quran.com/25/38"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6510,12 +6519,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة المائدة، الآية 114؛ https://quran.com/5/114",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "5:114 confirms Isa's supplication for a table from heaven.",
         "url": "https://quran.com/5/114"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6525,12 +6535,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة المؤمنون، الآية 12؛ https://quran.com/23/12",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "23:12 confirms creation from an extract of clay.",
         "url": "https://quran.com/23/12"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6540,12 +6551,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة القصص، الآية 7؛ https://quran.com/28/7",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "28:7 confirms the instruction to Musa's mother to nurse him.",
         "url": "https://quran.com/28/7"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6699,12 +6711,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الهمزة، الآية 1؛ https://quran.com/104/1",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "104:1 confirms the opening.",
         "url": "https://quran.com/104/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6729,12 +6742,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة التكوير، الآية 1؛ https://quran.com/81/1",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "81:1 confirms the opening.",
         "url": "https://quran.com/81/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6744,12 +6758,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة المطففين، الآية 6؛ https://quran.com/83/6",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "83:6 confirms the quoted phrase.",
         "url": "https://quran.com/83/6"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6759,12 +6774,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة المرسلات، الآية 1؛ https://quran.com/77/1",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "77:1 confirms the opening.",
         "url": "https://quran.com/77/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
@@ -6789,12 +6805,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة فصلت، الآية 46؛ https://quran.com/41/46",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "41:46 confirms the missing word.",
         "url": "https://quran.com/41/46"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
       }
     },
     {
