@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -685,14 +685,18 @@
       "category": "ramadan",
       "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة البقرة، الآية 197؛ وسورة الفجر، الآية 2 في أحد أقوال التفسير؛ https://quran.com/2/197",
+      "source": "إسلام ويب، دليل الحج، ترتيب المناسك؛ https://gcp.islamweb.net/ar/hajj/",
       "evidence": {
-        "label": "Relevant background only; additional specific evidence needed",
-        "url": "https://quran.com/2/197"
+        "url": "https://gcp.islamweb.net/ar/hajj/",
+        "label": "إسلام ويب، دليل الحج، ترتيب المناسك",
+        "additional_urls": [
+          "https://quran.com/2/197"
+        ]
       },
       "verification_detail": {
-        "level": "contextual_evidence_incomplete",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared with retrieved source excerpt; Hajj calendar and Duha timing supported by secondary fiqh guidance, Monday/Thursday fasting supported by indexed Tirmidhi 745 narration. Distractors and difficulty not independently reviewed."
       }
     },
     {
@@ -1404,14 +1408,18 @@
       "category": "ramadan",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح مسلم، حديث 1218؛ ترتيب أيام الحج؛ https://sunnah.com/muslim:1218",
+      "source": "إسلام ويب، دليل الحج، ترتيب المناسك؛ https://gcp.islamweb.net/ar/hajj/",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
-        "url": "https://sunnah.com/muslim:1218"
+        "url": "https://gcp.islamweb.net/ar/hajj/",
+        "label": "إسلام ويب، دليل الحج، ترتيب المناسك",
+        "additional_urls": [
+          "https://sunnah.com/muslim:1218"
+        ]
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared with retrieved source excerpt; Hajj calendar and Duha timing supported by secondary fiqh guidance, Monday/Thursday fasting supported by indexed Tirmidhi 745 narration. Distractors and difficulty not independently reviewed."
       }
     },
     {
@@ -1451,14 +1459,18 @@
       "category": "ramadan",
       "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح مسلم، حديث 1218؛ أعمال يوم النحر؛ https://sunnah.com/muslim:1218",
+      "source": "إسلام ويب، دليل الحج، ترتيب المناسك؛ https://gcp.islamweb.net/ar/hajj/",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
-        "url": "https://sunnah.com/muslim:1218"
+        "url": "https://gcp.islamweb.net/ar/hajj/",
+        "label": "إسلام ويب، دليل الحج، ترتيب المناسك",
+        "additional_urls": [
+          "https://sunnah.com/muslim:1218"
+        ]
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared with retrieved source excerpt; Hajj calendar and Duha timing supported by secondary fiqh guidance, Monday/Thursday fasting supported by indexed Tirmidhi 745 narration. Distractors and difficulty not independently reviewed."
       }
     },
     {
@@ -2147,14 +2159,18 @@
       "category": "ramadan",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح مسلم، حديث 1218؛ ترتيب أيام الحج؛ https://sunnah.com/muslim:1218",
+      "source": "إسلام ويب، دليل الحج، ترتيب المناسك؛ https://gcp.islamweb.net/ar/hajj/",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
-        "url": "https://sunnah.com/muslim:1218"
+        "url": "https://gcp.islamweb.net/ar/hajj/",
+        "label": "إسلام ويب، دليل الحج، ترتيب المناسك",
+        "additional_urls": [
+          "https://sunnah.com/muslim:1218"
+        ]
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared with retrieved source excerpt; Hajj calendar and Duha timing supported by secondary fiqh guidance, Monday/Thursday fasting supported by indexed Tirmidhi 745 narration. Distractors and difficulty not independently reviewed."
       }
     },
     {
@@ -2342,14 +2358,18 @@
       "category": "correct",
       "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح مسلم، حديث 1218؛ الوقوف بعرفة؛ https://sunnah.com/muslim:1218",
+      "source": "إسلام ويب، دليل الحج، ترتيب المناسك؛ https://gcp.islamweb.net/ar/hajj/",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
-        "url": "https://sunnah.com/muslim:1218"
+        "url": "https://gcp.islamweb.net/ar/hajj/",
+        "label": "إسلام ويب، دليل الحج، ترتيب المناسك",
+        "additional_urls": [
+          "https://sunnah.com/muslim:1218"
+        ]
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared with retrieved source excerpt; Hajj calendar and Duha timing supported by secondary fiqh guidance, Monday/Thursday fasting supported by indexed Tirmidhi 745 narration. Distractors and difficulty not independently reviewed."
       }
     },
     {
@@ -3981,14 +4001,18 @@
       "category": "general",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح مسلم، حديث 720؛ صلاة الضحى؛ https://sunnah.com/muslim:720",
+      "source": "إسلام ويب، فتوى 20221، وقت سنة الضحى؛ https://islamweb.net/ar/fatwa/print.php?id=20221",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://sunnah.com/muslim:720"
+        "url": "https://islamweb.net/ar/fatwa/print.php?id=20221",
+        "label": "إسلام ويب، فتوى 20221، وقت سنة الضحى",
+        "additional_urls": [
+          "https://sunnah.com/muslim:720"
+        ]
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared with retrieved source excerpt; Hajj calendar and Duha timing supported by secondary fiqh guidance, Monday/Thursday fasting supported by indexed Tirmidhi 745 narration. Distractors and difficulty not independently reviewed."
       }
     },
     {
@@ -7778,14 +7802,18 @@
       "category": "ramadan",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سنن الترمذي، حديث 745؛ https://sunnah.com/tirmidhi:745",
+      "source": "جامع الترمذي، حديث 745؛ https://sunnah.com/tirmidhi/8/64",
       "evidence": {
-        "label": "Editorial reference match; independent direct verification pending",
-        "url": "https://sunnah.com/tirmidhi:745"
+        "url": "https://sunnah.com/tirmidhi/8/64",
+        "label": "جامع الترمذي، حديث 745",
+        "additional_urls": [
+          "https://sunnah.com/tirmidhi:745"
+        ]
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared with retrieved source excerpt; Hajj calendar and Duha timing supported by secondary fiqh guidance, Monday/Thursday fasting supported by indexed Tirmidhi 745 narration. Distractors and difficulty not independently reviewed."
       }
     },
     {
