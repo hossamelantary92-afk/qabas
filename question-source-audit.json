@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -259,6 +259,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 118: Abu Hurayrah's extensive hadith transmission",
         "url": "https://sunnah.com/bukhari:118"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/bukhari:118; distractors and alternate citations not independently checked."
       }
     },
     {
@@ -946,6 +951,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 664 — Prophet instructs Abu Bakr to lead prayers",
         "url": "https://sunnah.com/bukhari:664"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/bukhari:664; distractors and alternate citations not independently checked."
       }
     },
     {
@@ -972,6 +982,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 617 — Bilal calls at night before Ibn Umm Maktum",
         "url": "https://sunnah.com/bukhari:617"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/bukhari:617; distractors and alternate citations not independently checked."
       }
     },
     {
@@ -2356,6 +2371,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 143: Ibn Abbas and the Prophet's prayer for his understanding of religion",
         "url": "https://sunnah.com/bukhari:143"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/bukhari:143; distractors and alternate citations not independently checked."
       }
     },
     {
@@ -3060,6 +3080,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 2846: al-Zubayr the Prophet's hawari",
         "url": "https://sunnah.com/bukhari:2846"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/bukhari:2846; distractors and alternate citations not independently checked."
       }
     },
     {
@@ -3071,6 +3096,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 4999: Abdullah ibn Masud named first in list of four Quran teachers",
         "url": "https://sunnah.com/bukhari:4999"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/bukhari:4999; distractors and alternate citations not independently checked."
       }
     },
     {
@@ -3093,6 +3123,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 4959: Prophet recites Surat al-Bayyinah to Ubayy ibn Kab",
         "url": "https://sunnah.com/bukhari:4959"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/bukhari:4959; distractors and alternate citations not independently checked."
       }
     },
     {
@@ -3771,6 +3806,11 @@
       "evidence": {
         "label": "Sahih al-Bukhari 3803: throne shook at the death of Saad ibn Muadh",
         "url": "https://sunnah.com/bukhari:3803"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/bukhari:3803; distractors and alternate citations not independently checked."
       }
     },
     {
@@ -4442,6 +4482,11 @@
       "evidence": {
         "label": "Sahih Muslim 2491: prayer for guidance of Abu Hurayrah's mother",
         "url": "https://sunnah.com/muslim:2491"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/muslim:2491; distractors and alternate citations not independently checked."
       }
     },
     {
@@ -4453,6 +4498,11 @@
       "evidence": {
         "label": "Bukhari 5048 — Abu Musa al-Ashari given a melodious voice like the family of David",
         "url": "https://sunnah.com/bukhari:5048"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved hadith text or translation at https://sunnah.com/bukhari:5048; distractors and alternate citations not independently checked."
       }
     },
     {
