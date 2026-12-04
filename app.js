@@ -2138,7 +2138,37 @@ function free(){return `${header()}<main class="screen"><div class="step-head"><
 function current(){return session?.queue?.[session.index]||null}
 function shuffled(arr){let a=[...arr];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function pool(level=0){let p=ACTIVE_Q.filter(q=>config.topics.includes(q.topic)&&(level===0||q.level===level));return shuffled(p)}
-function buildQueue(){multiEnabled=setupKind==='tournament';config.games=config.games.filter(id=>(multiEnabled?TOURNAMENT_GAMES:GAMES).some(g=>g[0]===id));if(!config.games.length)return [];const turns=[];let used=new Set();if(multiEnabled){const players=config.players.length;for(let round=0;round<config.rounds;round++){const game=config.games[round%config.games.length];const eligible=ACTIVE_Q.filter(q=>config.topics.includes(q.topic)&&!used.has(q.id)&&(game!=='guess'||Array.isArray(hints[q.id])&&hints[q.id].length===3));const levelOrder=config.level?[config.level]:[1,2,3];const availableLevels=levelOrder.filter(level=>eligible.filter(q=>q.level===level).length>=players);if(!availableLevels.length)break;const level=config.level||availableLevels[round%availableLevels.length];const available=shuffled(eligible.filter(q=>q.level===level));for(let player=0;player<players;player++){const q=available[player];used.add(q.id);turns.push({q:q.id,game,player,golden:false,round:round+1,level});}}}else{for(let i=0;i<config.rounds;i++){const game=config.games[i%config.games.length];const level=config.level||0;let options=ACTIVE_Q.filter(q=>config.topics.includes(q.topic)&&(level===0||q.level===level)&&!used.has(q.id));if(game==='guess')options=options.filter(q=>Array.isArray(hints[q.id])&&hints[q.id].length===3);if(!options.length)break;const q=shuffled(options)[0];used.add(q.id);turns.push({q:q.id,game,player:0,golden:false});}}if(turns.length&&multiEnabled){let options=ACTIVE_Q.filter(q=>config.topics.includes(q.topic)&&!used.has(q.id));if(options.length){const q=shuffled(options)[0];used.add(q.id);turns.push({q:q.id,game:'steal',player:0,golden:true});}}return turns;}
+function buildQueue(){
+multiEnabled=setupKind==='tournament';
+config.games=config.games.filter(id=>(multiEnabled?TOURNAMENT_GAMES:GAMES).some(g=>g[0]===id));
+if(!config.games.length)return [];
+const turns=[],used=new Set(),levelCounts=[0,0,0,0],topicCounts=new Map(),playerTopics=config.players.map(()=>new Map());
+const eligibleFor=(game)=>ACTIVE_Q.filter(q=>config.topics.includes(q.topic)&&!used.has(q.id)&&(game!=='guess'||Array.isArray(hints[q.id])&&hints[q.id].length===3));
+function pick(options,player){
+const local=playerTopics[player]||new Map();
+const q=shuffled(options).sort((a,b)=>(local.get(a.topic)||0)-(local.get(b.topic)||0)||(topicCounts.get(a.topic)||0)-(topicCounts.get(b.topic)||0))[0];
+if(!q)return null;
+used.add(q.id);local.set(q.topic,(local.get(q.topic)||0)+1);topicCounts.set(q.topic,(topicCounts.get(q.topic)||0)+1);return q;
+}
+const players=multiEnabled?config.players.length:1;
+for(let round=0;round<config.rounds;round++){
+const game=config.games[round%config.games.length],eligible=eligibleFor(game);
+const availableLevels=(config.level?[config.level]:[1,2,3]).filter(level=>eligible.filter(q=>q.level===level).length>=players);
+if(!availableLevels.length)break;
+const level=shuffled(availableLevels).sort((a,b)=>levelCounts[a]-levelCounts[b])[0];
+levelCounts[level]++;
+const options=eligible.filter(q=>q.level===level);
+const order=shuffled(Array.from({length:players},(_,i)=>i));
+const assignments=new Map();
+for(const player of order)assignments.set(player,pick(options.filter(q=>!used.has(q.id)),player));
+for(let player=0;player<players;player++){const q=assignments.get(player);turns.push({q:q.id,game,player,golden:false,round:round+1,level});}
+}
+if(turns.length&&multiEnabled){
+const q=shuffled(eligibleFor('steal'))[0];
+if(q){used.add(q.id);turns.push({q:q.id,game:'steal',player:0,golden:true});}
+}
+return turns;
+}
 function save(){if(session){try{localStorage.setItem(storeKey,JSON.stringify(session))}catch(e){notify('تعذر حفظ الجلسة على هذا المتصفح')}}}
 function load(){try{let s=JSON.parse(localStorage.getItem(storeKey)||'null');if(!s||!Array.isArray(s.players)||!Array.isArray(s.queue)||!Array.isArray(s.scores)||s.players.length!==s.scores.length||!Number.isInteger(s.index)||s.index<0||s.index>s.queue.length||!s.queue.every(t=>t&&typeof t.q==='string'&&typeof t.game==='string'&&Number.isInteger(t.player)&&t.player>=0&&t.player<s.players.length&&lookup(t.q)))return null;if(!s.players.length||!s.players.every(p=>typeof p==='string')||!s.scores.every(Number.isFinite)||!s.queue.length||!s.queue.every(t=>ACTIVE_Q.some(q=>q.id===t.q)&&GAMES.some(g=>g[0]===t.game)))return null;if(typeof s.multiplayer!=='boolean')s.multiplayer=true;s.usedIds=[...new Set([...(Array.isArray(s.usedIds)?s.usedIds.filter(id=>typeof id==='string'):[]),...s.queue.map(t=>t.q)])];s.remaining=Number.isFinite(s.remaining)?Math.max(0,Math.min(60,Math.floor(s.remaining))):60;s.clues=Number.isInteger(s.clues)?Math.max(1,Math.min(3,s.clues)):1;s.speedExhausted=Boolean(s.speedExhausted);if(!Array.isArray(s.freeResults))s.freeResults=[];if(s.settings&&(!Array.isArray(s.settings.topics)||![0,1,2,3].includes(s.settings.level)))delete s.settings;if(s.index===s.queue.length)s.finished=true;return s}catch(e){return null}}
 function initSession(queue,players){session={multiplayer:multiEnabled,kind:setupKind,settings:{level:config.level,topics:[...config.topics]},players,queue,index:0,scores:players.map(()=>0),answered:false,revealed:false,picked:-1,clues:1,selectedLevel:0,remaining:60,running:false,speedExhausted:false,speedCorrect:0,speedWrong:0,speedTotal:0,claimed:0,freeResults:[],freeTurnRecorded:false,finished:false,usedIds:queue.map(t=>t.q)};save();view='play';render()}
