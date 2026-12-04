@@ -15,7 +15,8 @@
     "prophets_editorial_curation": "2026-12-04: seven source-first additions on underrepresented prophets; flexible expansion target, quality first. 2026-12-04: five Quran-based additions on outcomes and lessons, batch 2. 2026-12-04: three additional questions on prophets' work, directly checked hadith. 2026-12-04: five additional Quran-based questions, checked against original verses. 2026-12-04: five additional Quran-based questions, batch 5; flexible target 145 rather than forcing 150.",
     "companions_editorial_curation": "2026-12-04: two new questions on Bilal and Umm Sulaym from directly checked Bukhari narrations. 2026-12-04: three additions on Asma, Umm Atiyya and Umm Salama; Arabic originals directly checked.",
     "seerah_editorial_curation": "82 questions registered; 82 marked directly cross-checked across recorded passes. Final pass: 12 records, with six source or wording refinements. Prior audit statuses retained; runtime and final editorial tests pending.",
-    "fiqh_editorial_curation": "Initial 4 purification questions directly checked against Quran 5:6 and Bukhari 137; runtime pending."
+    "fiqh_editorial_curation": "Initial 4 purification questions directly checked against Quran 5:6 and Bukhari 137; runtime pending.",
+    "fiqh_quality_review": "2026-12-05 V107: reviewed all 74 fiqh questions; refined choices or hints for fiq006, fiq011, fiq025, fiq027, fiq039, fiq045, fiq050, fiq055, fiq057, fiq062, fiq068, fiq070, fiq073, fiq074. No change to source verification status or question counts. Runtime pending."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
