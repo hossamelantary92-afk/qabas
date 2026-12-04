@@ -11,7 +11,7 @@
     "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed. Six further substitutions prioritize historical significance and Arab heritage while retaining 50 questions.",
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check.",
-    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith."
+    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -3042,15 +3042,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الكهف، الآية 25؛ https://quran.com/18/25",
+      "source": "صحيح مسلم، حديث 2589؛ https://sunnah.com/muslim:2589",
       "evidence": {
-        "label": "Quran 18/25 — primary text checked Nov 11 2026",
-        "url": "https://quran.com/18/25"
+        "label": "Published primary hadith passage checked against retrieved source excerpt.",
+        "url": "https://sunnah.com/muslim:2589"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Retrieved hadith passage supports prompt and answer; distractors reviewed."
       }
     },
     {
@@ -4466,15 +4466,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة البقرة، الآية 127؛ https://quran.com/2/127",
+      "source": "صحيح البخاري، حديث 5673؛ https://sunnah.com/bukhari:5673",
       "evidence": {
-        "label": "Quran 2/127 — source mapped and answer checked in 2026-11-11 editorial audit",
-        "url": "https://quran.com/2/127"
+        "label": "Published primary hadith passage checked against retrieved source excerpt.",
+        "url": "https://sunnah.com/bukhari:5673"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Retrieved hadith passage supports prompt and answer; distractors reviewed."
       }
     },
     {
@@ -7328,16 +7328,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة القلم، الآيات 17–20؛ https://quran.com/68/17",
+      "source": "صحيح البخاري، حديث 6138؛ https://sunnah.com/bukhari:6138",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
-        "url": "https://quran.com/68/17"
+        "label": "Published primary hadith passage checked against retrieved source excerpt.",
+        "url": "https://sunnah.com/bukhari:6138"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
-        "note": "68:17 contains the quoted wording; no matching phrase in surah 27."
+        "scope": "Retrieved hadith passage supports prompt and answer; distractors reviewed."
       }
     },
     {
@@ -8069,17 +8068,17 @@
     {
       "id": "x54",
       "category": "correct",
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة القصص، الآية 7؛ https://quran.com/28/7",
+      "source": "صحيح البخاري، حديث 6464؛ https://sunnah.com/bukhari:6464",
       "evidence": {
-        "label": "28:7 confirms the instruction to Musa's mother to nurse him.",
-        "url": "https://quran.com/28/7"
+        "label": "Published primary hadith passage checked against retrieved source excerpt.",
+        "url": "https://sunnah.com/bukhari:6464"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
+        "scope": "Retrieved hadith passage supports prompt and answer; distractors reviewed."
       }
     },
     {
@@ -9615,15 +9614,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الجن، الآية 1؛ https://quran.com/72/1",
+      "source": "صحيح مسلم، حديث 1036؛ https://sunnah.com/muslim:1036",
       "evidence": {
-        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
-        "url": "https://quran.com/72/1"
+        "label": "Published primary hadith passage checked against retrieved source excerpt.",
+        "url": "https://sunnah.com/muslim:1036"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
+        "scope": "Retrieved hadith passage supports prompt and answer; distractors reviewed."
       }
     },
     {
