@@ -4,10 +4,11 @@
   "repository": "hossamelantary92-afk/qabas",
   "purpose": "Transparent question-level provenance ledger, not an academic certification.",
   "scopes": {
-    "structural_validation": "873 stored records, 871 active after batch 35",
+    "structural_validation": "857 stored records, 855 active after places editorial curation",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration. 2026-12-04: 9 places questions checked against retrieved Saudipedia, UNESCO, Punjab Auqaf, mosque and university source excerpts; l24 deferred for more specific non-PDF evidence. 2026-12-04: 8 hadith records checked against retrieved source text, two quotations corrected. Bukhari 2732 unavailable; c44 deferred. 2026-12-04: 6 records checked against retrieved Bukhari texts and Dorar reproductions of Muslim narrations; alternate evidence recorded. 2026-12-04: 5 records checked against retrieved hadith texts; supporting references added for c13 and c66. r58 and c44 deferred pending explicit supporting details. 2026-12-04: 4 records checked against retrieved Dorar Bukhari reproduction, Quran juz indices and Ibn Baz fatwa. c31 remains pending until explicit exoneration passage is inspected. 2026-12-04: 9 additional actual app question/answer comparisons against retrieved texts; p39 deferred for wording refinement. 2026-12-04: nine further question-answer checks, with five app record edits for wording or references. 2026-12-04: five additional question-answer checks; corrected source attribution, qualified two prompts and distinguished historical reports and fiqh from primary hadith. 2026-12-04: final nine active question-answer checks, including clarified prompts and evidence; 600 active records now marked live_text_checked. This does not certify distractors, difficulty, all alternative citations, or deployment. Prayer counts checked via secondary quotation of consensus. 2026-12-04: eight new questions authored after retrieval of eight Arabic Quran passages; not a blanket certification of legacy records. 2026-12-04: 12 newly authored questions compared with retrieved Arabic passages in Luqman 12–15, Al-Isra 23–27, Al-Furqan 64–67. 2026-12-04: ten new prophet story questions checked against retrieved Quran passages 28:23–28, 18:61,71,79,82 and 12:76. 2026-12-04: ten new prophet story questions checked against directly retrieved Arabic Quran verses 2:260,21:58,11:40,44,12:47–49,27:28,35. 2026-12-04: ten new questions checked against retrieved verses 38:44,19:3,5,11,3:49,26:149,155,11:88. 2026-12-04: eleven new questions checked against directly retrieved Quran verses 20:90,91,94; 12:83,87; 37:102,107; 11:81; 38:26; 34:11. 2026-12-04: eight newly authored questions compared with Arabic verses retrieved in this turn: 37:143–144,38:34,27:19,12:93,11:46,19:31,26:128–130. 2026-12-04: eight companion questions supported by retrieved Bukhari 3781,3811,3820 and Muslim 2473a passages. 2026-12-04: batch 9 six questions checked against retrieved Bukhari 3808–3810,3812–3813; older records not reverified in this batch. 2026-12-04: batch 10 seven questions checked against Arabic text of Bukhari 101,1466,324,2760 and Muslim 2450a,2452. Legacy verification labels not independently validated. 2026-12-04: batch 11 eight questions compared against retrieved Bukhari 3661,3674,3701. Corrected c66 to Bukhari 3702. Prior batches not independently reverified. Batch 12: Arabic text of Bukhari 3730,3749,3750,3751 inspected; c96 wording corrected against 3674; c66 reference confirmed against 3702. Legacy records not independently reverified."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration. 2026-12-04: 9 places questions checked against retrieved Saudipedia, UNESCO, Punjab Auqaf, mosque and university source excerpts; l24 deferred for more specific non-PDF evidence. 2026-12-04: 8 hadith records checked against retrieved source text, two quotations corrected. Bukhari 2732 unavailable; c44 deferred. 2026-12-04: 6 records checked against retrieved Bukhari texts and Dorar reproductions of Muslim narrations; alternate evidence recorded. 2026-12-04: 5 records checked against retrieved hadith texts; supporting references added for c13 and c66. r58 and c44 deferred pending explicit supporting details. 2026-12-04: 4 records checked against retrieved Dorar Bukhari reproduction, Quran juz indices and Ibn Baz fatwa. c31 remains pending until explicit exoneration passage is inspected. 2026-12-04: 9 additional actual app question/answer comparisons against retrieved texts; p39 deferred for wording refinement. 2026-12-04: nine further question-answer checks, with five app record edits for wording or references. 2026-12-04: five additional question-answer checks; corrected source attribution, qualified two prompts and distinguished historical reports and fiqh from primary hadith. 2026-12-04: final nine active question-answer checks, including clarified prompts and evidence; 600 active records now marked live_text_checked. This does not certify distractors, difficulty, all alternative citations, or deployment. Prayer counts checked via secondary quotation of consensus. 2026-12-04: eight new questions authored after retrieval of eight Arabic Quran passages; not a blanket certification of legacy records. 2026-12-04: 12 newly authored questions compared with retrieved Arabic passages in Luqman 12–15, Al-Isra 23–27, Al-Furqan 64–67. 2026-12-04: ten new prophet story questions checked against retrieved Quran passages 28:23–28, 18:61,71,79,82 and 12:76. 2026-12-04: ten new prophet story questions checked against directly retrieved Arabic Quran verses 2:260,21:58,11:40,44,12:47–49,27:28,35. 2026-12-04: ten new questions checked against retrieved verses 38:44,19:3,5,11,3:49,26:149,155,11:88. 2026-12-04: eleven new questions checked against directly retrieved Quran verses 20:90,91,94; 12:83,87; 37:102,107; 11:81; 38:26; 34:11. 2026-12-04: eight newly authored questions compared with Arabic verses retrieved in this turn: 37:143–144,38:34,27:19,12:93,11:46,19:31,26:128–130. 2026-12-04: eight companion questions supported by retrieved Bukhari 3781,3811,3820 and Muslim 2473a passages. 2026-12-04: batch 9 six questions checked against retrieved Bukhari 3808–3810,3812–3813; older records not reverified in this batch. 2026-12-04: batch 10 seven questions checked against Arabic text of Bukhari 101,1466,324,2760 and Muslim 2450a,2452. Legacy verification labels not independently validated. 2026-12-04: batch 11 eight questions compared against retrieved Bukhari 3661,3674,3701. Corrected c66 to Bukhari 3702. Prior batches not independently reverified. Batch 12: Arabic text of Bukhari 3730,3749,3750,3751 inspected; c96 wording corrected against 3674; c66 reference confirmed against 3702. Legacy records not independently reverified.",
+    "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -15,7 +16,7 @@
     "withheld_pending_review": "Question excluded from the active library due to unresolved issues."
   },
   "counts": {
-    "source_directly_cross_checked_in_this_audit": 871,
+    "source_directly_cross_checked_in_this_audit": 855,
     "withheld_pending_review": 2,
     "source_identified_not_independently_cross_checked": 0
   },
@@ -625,7 +626,7 @@
     {
       "id": "l03",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة التوبة، الآية 108؛ صحيح البخاري، حديث 1193؛ https://sunnah.com/bukhari:1193؛ https://saudipedia.com/en/list-of-islamic-historical-sites-in-al-madinah-al-munawarah",
       "evidence": {
@@ -641,7 +642,7 @@
     {
       "id": "l04",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الإسراء، الآية 1؛ المراجع الجغرافية؛ https://quran.com/17/1؛ https://saudipedia.com/en/islam",
       "evidence": {
@@ -657,7 +658,7 @@
     {
       "id": "l05",
       "category": "places",
-      "difficulty": 3,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة التوبة، الآية 40؛ صحيح البخاري، حديث 3905",
       "evidence": {
@@ -1353,7 +1354,7 @@
     {
       "id": "l07",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "موقع جبل الرحمة الجغرافي داخل مشعر عرفات؛ https://saudipedia.com/en/jabal-al-rahmah",
       "evidence": {
@@ -1366,25 +1367,9 @@
       }
     },
     {
-      "id": "l08",
-      "category": "places",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح البخاري، حديث 1193؛ https://sunnah.com/bukhari:1193؛ https://saudipedia.com/en/quba-mosque",
-      "evidence": {
-        "url": "https://saudipedia.com/en/quba-mosque",
-        "label": "Specific original or official reference supporting the question's narrow claim"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Focused batch source check"
-      }
-    },
-    {
       "id": "l09",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البقرة، الآيات 142–144؛ صحيح البخاري، حديث 4486؛ https://sunnah.com/bukhari:4486",
       "evidence": {
@@ -1394,22 +1379,6 @@
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-11-11"
-      }
-    },
-    {
-      "id": "l10",
-      "category": "places",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح البخاري، حديث 2889؛ موقع جبل أحد الجغرافي؛ https://sunnah.com/bukhari:2889؛ https://saudipedia.com/en/mount-uhud",
-      "evidence": {
-        "url": "https://saudipedia.com/en/mount-uhud",
-        "label": "Specific original or official reference supporting the question's narrow claim"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Focused batch source check"
       }
     },
     {
@@ -2092,7 +2061,7 @@
     {
       "id": "l12",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سعوديبيديا، «مسجد القبلتين»؛ https://saudipedia.com/مسجد-القبلتين",
       "evidence": {
@@ -2111,7 +2080,7 @@
     {
       "id": "l13",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "صحيح مسلم، حديث 1218 (صفة حجة النبي ﷺ)؛ https://sunnah.com/muslim:1218؛ https://saudipedia.com/en/hajj",
       "evidence": {
@@ -2125,25 +2094,9 @@
       }
     },
     {
-      "id": "l14",
-      "category": "places",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة البقرة، الآية 158؛ موضع المسعى في المسجد الحرام؛ https://quran.com/2/158؛ https://saudipedia.com/en/safa-and-marwa",
-      "evidence": {
-        "url": "https://saudipedia.com/en/safa-and-marwa",
-        "label": "Specific original or official reference supporting the question's narrow claim"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Focused batch source check"
-      }
-    },
-    {
       "id": "l15",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "صحيح البخاري، حديث 2889؛ https://sunnah.com/bukhari:2889",
       "evidence": {
@@ -2822,7 +2775,7 @@
     {
       "id": "l16",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "الموقع الرسمي للأزهر الشريف؛ تعريف الجامع الأزهر؛ https://whc.unesco.org/en/list/89",
       "evidence": {
@@ -2838,27 +2791,11 @@
     {
       "id": "l17",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "وزارة الأوقاف المصرية؛ جامع عمرو بن العاص بالفسطاط؛ https://whc.unesco.org/en/list/89",
       "evidence": {
         "url": "https://whc.unesco.org/en/list/89",
-        "label": "Specific original or official reference supporting the question's narrow claim"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Focused batch source check"
-      }
-    },
-    {
-      "id": "l18",
-      "category": "places",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح مسلم، حديث 1218؛ صفة الحج؛ https://sunnah.com/muslim:1218؛ https://saudipedia.com/en/hajj",
-      "evidence": {
-        "url": "https://saudipedia.com/en/hajj",
         "label": "Specific original or official reference supporting the question's narrow claim"
       },
       "verification_detail": {
@@ -2885,7 +2822,7 @@
     {
       "id": "l20",
       "category": "places",
-      "difficulty": 3,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "المراجع الجغرافية والتاريخية؛ الجامع الأموي بدمشق؛ https://whc.unesco.org/en/list/20/",
       "evidence": {
@@ -3555,7 +3492,7 @@
     {
       "id": "l21",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "مؤسسة مسجد الحسن الثاني، «مسجد الحسن الثاني، الدار البيضاء»؛ https://www.fmh2.ma/ar",
       "evidence": {
@@ -3585,7 +3522,7 @@
     {
       "id": "l23",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "وزارة الثقافة والسياحة التركية؛ جامع السلطان أحمد؛ https://whc.unesco.org/en/list/356",
       "evidence": {
@@ -3598,26 +3535,9 @@
       }
     },
     {
-      "id": "l24",
-      "category": "places",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "إدارة أوقاف القدس وشؤون المسجد الأقصى المبارك",
-      "evidence": {
-        "url": "https://awqafalquds.org/ar/content/المسجد-الأقصى",
-        "label": "إدارة أوقاف القدس وشؤون المسجد الأقصى المبارك"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-12-04",
-        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
-        "note": "يقع المسجد الأقصى في الزاوية الجنوبية الشرقية من البلدة القديمة."
-      }
-    },
-    {
       "id": "l25",
       "category": "places",
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "وزارة الأوقاف المغربية؛ جامع القرويين؛ https://www.visitmorocco.com/en/travel/fez/medina",
       "evidence": {
@@ -4289,7 +4209,7 @@
     {
       "id": "l26",
       "category": "places",
-      "difficulty": 1,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سعوديبيديا، «غار حراء»؛ https://saudipedia.com/غار-حراء",
       "evidence": {
@@ -4358,7 +4278,7 @@
     {
       "id": "l30",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "الموقع الرسمي لجامع الشيخ زايد الكبير؛ https://www.szgmc.gov.ae/en/worshippers/en-w-getting-to-the-mosque",
       "evidence": {
@@ -5027,42 +4947,6 @@
       }
     },
     {
-      "id": "l31",
-      "category": "places",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سعوديبيديا، «مكة المكرمة»؛ وكالة الأنباء السعودية؛ https://saudipedia.com/en/saudi-arabia",
-      "evidence": {
-        "label": "Saudipedia Kingdom of Saudi Arabia",
-        "url": "https://saudipedia.com/en/saudi-arabia"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11"
-      }
-    },
-    {
-      "id": "l32",
-      "category": "places",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "اليونسكو، «القيروان»، رقم 499؛ https://whc.unesco.org/ar/list/499",
-      "evidence": {
-        "label": "Official source explicitly supports answer",
-        "url": "https://whc.unesco.org/en/list/0499/",
-        "additional_urls": [
-          "https://whc.unesco.org/ar/list/499"
-        ]
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-12-04",
-        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
-        "note": "UNESCO explicitly places Kairouan in central Tunisia.",
-        "source_url": "https://whc.unesco.org/en/list/0499/"
-      }
-    },
-    {
       "id": "l33",
       "category": "places",
       "difficulty": 2,
@@ -5081,7 +4965,7 @@
     {
       "id": "l34",
       "category": "places",
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "هيئة تنمية العاصمة الباكستانية؛ مسجد فيصل؛ https://salampakistan.gov.pk/where-to-go/category/islamabad/location/faisal-mosque",
       "evidence": {
@@ -5781,21 +5665,6 @@
       }
     },
     {
-      "id": "l36",
-      "category": "places",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "موقع مديرية الأوقاف التركية؛ جامع السليمانية؛ https://whc.unesco.org/en/list/356",
-      "evidence": {
-        "label": "اليونسكو - السليمانية بإسطنبول",
-        "url": "https://whc.unesco.org/en/list/356"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11"
-      }
-    },
-    {
       "id": "l37",
       "category": "places",
       "difficulty": 2,
@@ -5830,7 +5699,7 @@
     {
       "id": "l39",
       "category": "places",
-      "difficulty": 3,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "دائرة الأوقاف الإسلامية في القدس؛ معالم الأقصى؛ https://whc.unesco.org/en/list/148",
       "evidence": {
@@ -5845,7 +5714,7 @@
     {
       "id": "l40",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "وزارة الأوقاف المغربية؛ مسجد الكتبية؛ https://whc.unesco.org/en/list/331",
       "evidence": {
@@ -6526,7 +6395,7 @@
     {
       "id": "l41",
       "category": "places",
-      "difficulty": 1,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "اليونسكو؛ المدن القديمة في دجينّي؛ https://whc.unesco.org/en/list/116",
       "evidence": {
@@ -6539,24 +6408,9 @@
       }
     },
     {
-      "id": "l42",
-      "category": "places",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "اليونسكو؛ تمبكتو ومسجد جينغاريبر؛ https://whc.unesco.org/en/list/119",
-      "evidence": {
-        "label": "Retrieved primary or official source and checked the answer",
-        "url": "https://whc.unesco.org/en/list/119"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11"
-      }
-    },
-    {
       "id": "l43",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "اليونسكو؛ مسجد السليمية ومجمعه الاجتماعي؛ https://whc.unesco.org/en/list/1366",
       "evidence": {
@@ -6569,25 +6423,9 @@
       }
     },
     {
-      "id": "l44",
-      "category": "places",
-      "difficulty": 3,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "المصادر الرسمية للسياحة الإندونيسية؛ مسجد بيت الرحمن؛ https://www.indonesia.travel/sa/ar/travel-ideas/pilgrimage/the-baiturrahman-grand-mosque-a-symbol-of-faith-and-resilience-in-banda-aceh",
-      "evidence": {
-        "label": "Indonesia tourism: Baiturrahman Mosque Banda Aceh",
-        "url": "https://www.indonesia.travel/sa/ar/travel-ideas/pilgrimage/the-baiturrahman-grand-mosque-a-symbol-of-faith-and-resilience-in-banda-aceh"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Opened specific source and compared relevant assertion"
-      }
-    },
-    {
       "id": "l45",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "اليونسكو؛ المركز التاريخي لمدينة بخارى؛ https://whc.unesco.org/en/list/602",
       "evidence": {
@@ -7253,21 +7091,6 @@
         "level": "live_text_checked",
         "review_date": "2026-12-04",
         "scope": "Primary text, question, answer, distractors checked; difficulty pending."
-      }
-    },
-    {
-      "id": "l46",
-      "category": "places",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "اليونسكو؛ مدينة هرر جوجول المحصّنة؛ https://whc.unesco.org/en/list/1189",
-      "evidence": {
-        "label": "اليونسكو - هرر جوجول بإثيوبيا",
-        "url": "https://whc.unesco.org/en/list/1189"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11"
       }
     },
     {
@@ -7989,21 +7812,6 @@
       }
     },
     {
-      "id": "l51",
-      "category": "places",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "اليونسكو، ميدان نقش جهان؛ https://whc.unesco.org/en/list/115",
-      "evidence": {
-        "label": "Relevant source independently opened and checked in this batch",
-        "url": "https://whc.unesco.org/en/list/115"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11"
-      }
-    },
-    {
       "id": "l52",
       "category": "places",
       "difficulty": 2,
@@ -8012,21 +7820,6 @@
       "evidence": {
         "label": "اليونسكو - مسجد الحاكم بالقاهرة",
         "url": "https://whc.unesco.org/en/list/89"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11"
-      }
-    },
-    {
-      "id": "l53",
-      "category": "places",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "هيئة السياحة الماليزية؛ https://www.tourism.gov.my/media/view/historytm-highlights-malaysia-s-stunning-mosques",
-      "evidence": {
-        "label": "Tourism Malaysia",
-        "url": "https://www.tourism.gov.my/media/view/historytm-highlights-malaysia-s-stunning-mosques"
       },
       "verification_detail": {
         "level": "live_text_checked",
@@ -8736,21 +8529,6 @@
       }
     },
     {
-      "id": "l56",
-      "category": "places",
-      "difficulty": 1,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "اليونسكو؛ مدينة زنجبار الحجرية؛ https://whc.unesco.org/en/list/173",
-      "evidence": {
-        "label": "Relevant source independently opened and checked in this batch",
-        "url": "https://whc.unesco.org/en/list/173"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11"
-      }
-    },
-    {
       "id": "l57",
       "category": "places",
       "difficulty": 2,
@@ -8764,21 +8542,6 @@
         "level": "live_text_checked",
         "review_date": "2026-11-11",
         "note": "Tlemcen Algeria and Sidi Boumediene"
-      }
-    },
-    {
-      "id": "l58",
-      "category": "places",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "اليونسكو؛ ضريح أسكيا؛ https://whc.unesco.org/en/list/1139",
-      "evidence": {
-        "label": "Relevant source independently opened and checked in this batch",
-        "url": "https://whc.unesco.org/en/list/1139"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11"
       }
     },
     {
@@ -9560,7 +9323,7 @@
     {
       "id": "l61",
       "category": "places",
-      "difficulty": 1,
+      "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "معالم مزار شريف؛ https://mudh.gov.af/en/reconstruction-and-renovation-work-blue-mosque-started-mazar-e-sharif",
       "evidence": {
@@ -9576,7 +9339,7 @@
     {
       "id": "l62",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "تراث مدينة شيراز؛ https://visitiran.ir/attraction/nasir-al-mulk-mosque",
       "evidence": {
@@ -9587,22 +9350,6 @@
         "level": "live_text_checked",
         "review_date": "2026-11-11",
         "note": "Nasir al Mulk Shiraz Iran"
-      }
-    },
-    {
-      "id": "l63",
-      "category": "places",
-      "difficulty": 2,
-      "status": "source_directly_cross_checked_in_this_audit",
-      "source": "تاريخ سجلماسة؛ https://archeologie.culture.gouv.fr/monde/fr/sijilmasa",
-      "evidence": {
-        "label": "French Ministry of Culture archeology locates Sijilmassa in Morocco",
-        "url": "https://archeologie.culture.gouv.fr/monde/fr/sijilmasa"
-      },
-      "verification_detail": {
-        "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Primary/official subject-matter page inspected for stated narrow assertion"
       }
     },
     {
@@ -9624,7 +9371,7 @@
     {
       "id": "l65",
       "category": "places",
-      "difficulty": 2,
+      "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "التاريخ العمراني لمدينة كانو، نيجيريا؛ الجامع الكبير؛ https://www.islamicarchitecturalheritage.com/listings/great-mosque-of-kano",
       "evidence": {
@@ -9640,7 +9387,7 @@
     {
       "id": "l66",
       "category": "places",
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "هيئة المسح الأثري للهند؛ https://whc.unesco.org/en/list/252",
       "evidence": {
