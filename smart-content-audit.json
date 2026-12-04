@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-04",
+  "scope": "Static structural screening, not independent religious authentication",
+  "records": 602,
+  "active": 600,
+  "held": [
+    "c09",
+    "r04"
+  ],
+  "choice_sets": 602,
+  "structural_errors": [],
+  "topics": {
+    "prophets": 71,
+    "companions": 70,
+    "general": 66,
+    "verse": 66,
+    "hadith": 66,
+    "places": 66,
+    "ramadan": 65,
+    "quotes": 65,
+    "correct": 65
+  },
+  "levels": {
+    "1": 129,
+    "2": 344,
+    "3": 127
+  },
+  "source_types": {
+    "quran": 330,
+    "hadith": 178,
+    "other": 92
+  },
+  "source_mismatches_resolved": [
+    "c19",
+    "c20",
+    "c22",
+    "g39"
+  ],
+  "semantic_flags": [
+    {
+      "ids": [
+        "l02",
+        "l08"
+      ],
+      "resolution": "Distinct mosques; retain both."
+    },
+    {
+      "ids": [
+        "x50",
+        "x59"
+      ],
+      "resolution": "Distinct surahs and opening letters; retain both."
+    }
+  ],
+  "verification_counts": {
+    "legacy_unclassified": 300,
+    "live_text_checked": 268,
+    "held": 2,
+    "contextual_evidence_incomplete": 13,
+    "editorial_mapping_pending_independent_text_check": 19
+  },
+  "limitations": "Lexical screening does not establish absence of all semantic duplication, validity of distractors, difficulty, or authenticity. Source reconciliation is editorial only."
+}

@@ -1368,7 +1368,7 @@
       "category": "companions",
       "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح البخاري، حديث 4987",
+      "source": "صحيح البخاري، حديث 4987؛ https://sunnah.com/bukhari:4987",
       "evidence": {
         "label": "Sahih al-Bukhari 4987 — Uthman commissioned copies of the Quran",
         "url": "https://sunnah.com/bukhari:4987"
@@ -1379,7 +1379,7 @@
       "category": "companions",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح البخاري، حديث 3706؛ صحيح مسلم، حديث 2404",
+      "source": "صحيح البخاري، حديث 3706؛ https://sunnah.com/bukhari:3706 ؛ صحيح مسلم، حديث 2404",
       "evidence": {
         "label": "Sahih Muslim 2404a — Ali's rank to the Prophet like Aaron to Moses, without subsequent prophethood",
         "url": "https://sunnah.com/muslim:2404a"
@@ -1950,7 +1950,7 @@
       "category": "companions",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح البخاري، حديث 143",
+      "source": "صحيح البخاري، حديث 143؛ https://sunnah.com/bukhari:143",
       "evidence": {
         "label": "Sahih al-Bukhari 143: Ibn Abbas and the Prophet's prayer for his understanding of religion",
         "url": "https://sunnah.com/bukhari:143"
@@ -4343,7 +4343,7 @@
       "category": "general",
       "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "مطالع سور الجن والكافرون والإخلاص والفلق والناس؛ https://quran.com/72/1 ؛ https://quran.com/109/1 ؛ https://quran.com/112/1 ؛ https://quran.com/113/1 ؛ https://quran.com/114/1",
+      "source": "مطالع السور الخمس: https://quran.com/72/1 ؛ https://quran.com/109/1 ؛ https://quran.com/112/1 ؛ https://quran.com/113/1 ؛ https://quran.com/114/1",
       "evidence": {
         "label": "Five surah openings collectively reviewed; the count cannot be proven by just one verse",
         "url": "https://quran.com/72/1"
