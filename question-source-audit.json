@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration. 2026-12-04: 9 places questions checked against retrieved Saudipedia, UNESCO, Punjab Auqaf, mosque and university source excerpts; l24 deferred for more specific non-PDF evidence. 2026-12-04: 8 hadith records checked against retrieved source text, two quotations corrected. Bukhari 2732 unavailable; c44 deferred. 2026-12-04: 6 records checked against retrieved Bukhari texts and Dorar reproductions of Muslim narrations; alternate evidence recorded. 2026-12-04: 5 records checked against retrieved hadith texts; supporting references added for c13 and c66. r58 and c44 deferred pending explicit supporting details. 2026-12-04: 4 records checked against retrieved Dorar Bukhari reproduction, Quran juz indices and Ibn Baz fatwa. c31 remains pending until explicit exoneration passage is inspected."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration. 2026-12-04: 9 places questions checked against retrieved Saudipedia, UNESCO, Punjab Auqaf, mosque and university source excerpts; l24 deferred for more specific non-PDF evidence. 2026-12-04: 8 hadith records checked against retrieved source text, two quotations corrected. Bukhari 2732 unavailable; c44 deferred. 2026-12-04: 6 records checked against retrieved Bukhari texts and Dorar reproductions of Muslim narrations; alternate evidence recorded. 2026-12-04: 5 records checked against retrieved hadith texts; supporting references added for c13 and c66. r58 and c44 deferred pending explicit supporting details. 2026-12-04: 4 records checked against retrieved Dorar Bukhari reproduction, Quran juz indices and Ibn Baz fatwa. c31 remains pending until explicit exoneration passage is inspected. 2026-12-04: 9 additional actual app question/answer comparisons against retrieved texts; p39 deferred for wording refinement."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -1009,6 +1009,12 @@
       "evidence": {
         "label": "Quran 33:37 — Zayd named explicitly; Tafsir identifies Zayd ibn Harithah",
         "url": "https://quran.com/33/37"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared actual app.js question and answer against retrieved Quran text/context or hadith translation; distractors not independently checked.",
+        "note": "Quran 33:37 explicitly names Zayd; Ibn Kathir excerpt identifies Zayd ibn Harithah."
       }
     },
     {
@@ -2473,6 +2479,12 @@
       "evidence": {
         "label": "Quran 21/87 — primary text checked Nov 11 2026",
         "url": "https://quran.com/21/87"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared actual app.js question and answer against retrieved Quran text/context or hadith translation; distractors not independently checked.",
+        "note": "Quran 21:87 and Ibn Kathir excerpt identify Yunus."
       }
     },
     {
@@ -3937,6 +3949,12 @@
       "evidence": {
         "label": "Sahih al-Bukhari 4750: revelation of Quran 24:11–20 about Aishah's innocence",
         "url": "https://sunnah.com/bukhari:4750"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared actual app.js question and answer against retrieved Quran text/context or hadith translation; distractors not independently checked.",
+        "note": "Bukhari 4750 retrieved English translation explicitly confirms Aisha's exoneration and revelation of Quran 24:11–20."
       }
     },
     {
@@ -4599,6 +4617,12 @@
       "evidence": {
         "label": "Question p37 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/17/102"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared actual app.js question and answer against retrieved Quran text/context or hadith translation; distractors not independently checked.",
+        "note": "Quran 17:101–102 context identifies Musa."
       }
     },
     {
@@ -4610,6 +4634,12 @@
       "evidence": {
         "label": "Question p38 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/21/79"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared actual app.js question and answer against retrieved Quran text/context or hadith translation; distractors not independently checked.",
+        "note": "Quran 21:78–79 explicitly names Sulayman."
       }
     },
     {
@@ -4632,6 +4662,12 @@
       "evidence": {
         "label": "Question p40 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/11/71"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared actual app.js question and answer against retrieved Quran text/context or hadith translation; distractors not independently checked.",
+        "note": "Quran 11:69–72 identifies Ibrahim and the promise to his wife."
       }
     },
     {
@@ -7515,6 +7551,12 @@
       "evidence": {
         "label": "Question p59 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/68/4"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared actual app.js question and answer against retrieved Quran text/context or hadith translation; distractors not independently checked.",
+        "note": "Quran 68:2–4 context addresses the Prophet Muhammad."
       }
     },
     {
@@ -8264,6 +8306,12 @@
       "evidence": {
         "label": "Question p65 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/21/112"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared actual app.js question and answer against retrieved Quran text/context or hadith translation; distractors not independently checked.",
+        "note": "Quran 21:107–112 identifies the Messenger; Hafs wording checked, other reading not separately checked."
       }
     },
     {
@@ -8927,6 +8975,12 @@
       "evidence": {
         "label": "Question p66 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/20/42"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared actual app.js question and answer against retrieved Quran text/context or hadith translation; distractors not independently checked.",
+        "note": "Quran 20:42 and surrounding context identify Musa."
       }
     },
     {
