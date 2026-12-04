@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration. 2026-12-04: 9 places questions checked against retrieved Saudipedia, UNESCO, Punjab Auqaf, mosque and university source excerpts; l24 deferred for more specific non-PDF evidence. 2026-12-04: 8 hadith records checked against retrieved source text, two quotations corrected. Bukhari 2732 unavailable; c44 deferred. 2026-12-04: 6 records checked against retrieved Bukhari texts and Dorar reproductions of Muslim narrations; alternate evidence recorded. 2026-12-04: 5 records checked against retrieved hadith texts; supporting references added for c13 and c66. r58 and c44 deferred pending explicit supporting details. 2026-12-04: 4 records checked against retrieved Dorar Bukhari reproduction, Quran juz indices and Ibn Baz fatwa. c31 remains pending until explicit exoneration passage is inspected. 2026-12-04: 9 additional actual app question/answer comparisons against retrieved texts; p39 deferred for wording refinement. 2026-12-04: nine further question-answer checks, with five app record edits for wording or references. 2026-12-04: five additional question-answer checks; corrected source attribution, qualified two prompts and distinguished historical reports and fiqh from primary hadith."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration. 2026-12-04: 9 places questions checked against retrieved Saudipedia, UNESCO, Punjab Auqaf, mosque and university source excerpts; l24 deferred for more specific non-PDF evidence. 2026-12-04: 8 hadith records checked against retrieved source text, two quotations corrected. Bukhari 2732 unavailable; c44 deferred. 2026-12-04: 6 records checked against retrieved Bukhari texts and Dorar reproductions of Muslim narrations; alternate evidence recorded. 2026-12-04: 5 records checked against retrieved hadith texts; supporting references added for c13 and c66. r58 and c44 deferred pending explicit supporting details. 2026-12-04: 4 records checked against retrieved Dorar Bukhari reproduction, Quran juz indices and Ibn Baz fatwa. c31 remains pending until explicit exoneration passage is inspected. 2026-12-04: 9 additional actual app question/answer comparisons against retrieved texts; p39 deferred for wording refinement. 2026-12-04: nine further question-answer checks, with five app record edits for wording or references. 2026-12-04: five additional question-answer checks; corrected source attribution, qualified two prompts and distinguished historical reports and fiqh from primary hadith. 2026-12-04: final nine active question-answer checks, including clarified prompts and evidence; 600 active records now marked live_text_checked. This does not certify distractors, difficulty, all alternative citations, or deployment. Prayer counts checked via secondary quotation of consensus."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -838,14 +838,16 @@
       "category": "correct",
       "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح البخاري، حديث 350؛ أحاديث عدد ركعات الصلوات؛ https://sunnah.com/bukhari:350",
+      "source": "ابن المنذر، الأوسط في السنن والإجماع؛ نقل دار الإفتاء المصرية لإجماع عدد الركعات",
       "evidence": {
-        "label": "Relevant background only; additional specific evidence needed",
-        "url": "https://sunnah.com/bukhari:350"
+        "url": "https://www.elwatannews.com/news/details/8408363",
+        "label": "ابن المنذر، الأوسط في السنن والإجماع؛ نقل دار الإفتاء المصرية لإجماع عدد الركعات"
       },
       "verification_detail": {
-        "level": "contextual_evidence_incomplete",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
+        "note": "أجمع العلماء على أن فرض الفجر ركعتان."
       }
     },
     {
@@ -3599,15 +3601,16 @@
       "category": "places",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "دائرة الأوقاف الإسلامية في القدس؛ موقع المسجد الأقصى؛ https://quran.com/17/1؛ https://whc.unesco.org/en/list/148",
+      "source": "إدارة أوقاف القدس وشؤون المسجد الأقصى المبارك",
       "evidence": {
-        "url": "https://whc.unesco.org/en/list/148",
-        "label": "Related specific passage, but full comparative claim still requires independent corroboration"
+        "url": "https://awqafalquds.org/ar/content/المسجد-الأقصى",
+        "label": "إدارة أوقاف القدس وشؤون المسجد الأقصى المبارك"
       },
       "verification_detail": {
-        "level": "contextual_evidence_incomplete",
-        "review_date": "2026-11-11",
-        "note": "Evidence improved but still not conclusive"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
+        "note": "يقع المسجد الأقصى في الزاوية الجنوبية الشرقية من البلدة القديمة."
       }
     },
     {
@@ -4387,14 +4390,16 @@
       "category": "ramadan",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة البقرة، الآية 187؛ كتب فقه الصيام؛ https://quran.com/2/187",
+      "source": "سورة البقرة، الآية 187؛ تفسير الطبري",
       "evidence": {
-        "label": "Editorial reference match; independent direct verification pending",
-        "url": "https://quran.com/2/187"
+        "url": "https://quran.com/ar/2%3A187/tafsirs/ar-tafsir-al-tabari",
+        "label": "سورة البقرة، الآية 187؛ تفسير الطبري"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
+        "note": "الإفطار هو إنهاء الصوم عند دخول الليل، وإباحة الأكل والشرب."
       }
     },
     {
@@ -5474,10 +5479,19 @@
       "category": "companions",
       "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح البخاري، حديث 3911؛ خبر أبي أيوب",
+      "source": "صحيح مسلم، حديث أبي أيوب الأنصاري؛ الدرر السنية",
       "evidence": {
-        "label": "Bukhari 3911 — Abu Ayyub offers his home upon the Prophet's arrival in Madinah",
-        "url": "https://sunnah.com/bukhari:3911"
+        "url": "https://dorar.net/hadith/sharh/16769",
+        "label": "صحيح مسلم، حديث أبي أيوب الأنصاري؛ الدرر السنية",
+        "additional_urls": [
+          "https://dorar.net/h/VzFL7Oqz/osoul"
+        ]
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
+        "note": "نزل النبي ﷺ في بيت أبي أيوب الأنصاري عند قدومه المدينة."
       }
     },
     {
@@ -5522,10 +5536,16 @@
       "category": "general",
       "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح البخاري، أبواب مواقيت الصلاة وصفة الصلاة؛ الإجماع العملي؛ https://sunnah.com/bukhari:1091",
+      "source": "ابن المنذر، الأوسط في السنن والإجماع؛ نقل دار الإفتاء المصرية لإجماع عدد الركعات",
       "evidence": {
-        "label": "Question g36 — documented primary text check on 2026-11-11",
-        "url": "https://sunnah.com/bukhari:1091"
+        "url": "https://www.elwatannews.com/news/details/8408363",
+        "label": "ابن المنذر، الأوسط في السنن والإجماع؛ نقل دار الإفتاء المصرية لإجماع عدد الركعات"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
+        "note": "أجمع العلماء على أن فرض المغرب ثلاث ركعات."
       }
     },
     {
@@ -6019,10 +6039,19 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الكهف، الآيات 60–82؛ https://quran.com/18/60",
+      "source": "سورة الكهف، الآيات 60–82؛ صحيح البخاري 3400",
       "evidence": {
-        "label": "Question x37 — documented primary text check on 2026-11-11",
-        "url": "https://quran.com/18/60"
+        "url": "https://hadeeth.com/hadith/5411",
+        "label": "سورة الكهف، الآيات 60–82؛ صحيح البخاري 3400",
+        "additional_urls": [
+          "https://quran.com/al-kahf/60-82"
+        ]
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
+        "note": "وردت القصة في الكهف، وبيّن الحديث الصحيح أن العبد الصالح هو الخضر."
       }
     },
     {
@@ -6255,10 +6284,16 @@
       "category": "general",
       "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "الموسوعة الفقهية (الدرر السنية)، أوقات الصلوات المفروضة؛ https://ketabonline.com/ar/books/4641/read?index=1036256%2F1036320%2F1036335%2F1036345&page=88&part=1",
+      "source": "ابن المنذر، الأوسط في السنن والإجماع؛ نقل دار الإفتاء المصرية لإجماع عدد الركعات",
       "evidence": {
-        "label": "Question g41 — documented primary text check on 2026-11-11",
-        "url": "https://education.ksu.edu.sa/sites/education.ksu.edu.sa/files/attach/book_6.pdf"
+        "url": "https://www.elwatannews.com/news/details/8408363",
+        "label": "ابن المنذر، الأوسط في السنن والإجماع؛ نقل دار الإفتاء المصرية لإجماع عدد الركعات"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
+        "note": "فرض العشاء للمقيم أربع ركعات."
       }
     },
     {
@@ -6897,15 +6932,16 @@
       "category": "companions",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سير أعلام النبلاء، ترجمة عمر بن الخطاب؛ https://sunnah.com/adab:856",
+      "source": "سير أعلام النبلاء للذهبي، ترجمة عمر الفاروق",
       "evidence": {
-        "label": "Al-Adab Al-Mufrad 856; proves Faruq epithet but not Abu Hafs kunya",
-        "url": "https://sunnah.com/adab:856"
+        "url": "https://www.islamweb.net/ar/library/content/60/6448/ترجمة-عمر-الفاروق-ومناقبه",
+        "label": "سير أعلام النبلاء للذهبي، ترجمة عمر الفاروق"
       },
       "verification_detail": {
-        "level": "contextual_evidence_incomplete",
-        "review_date": "2026-11-11",
-        "note": "Source supports title al-Faruq but not independently the kunya Abu Hafs; find additional source before full verification."
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
+        "note": "ذكر الذهبي كنية عمر بن الخطاب: أبو حفص، ولقبه الفاروق."
       }
     },
     {
@@ -8441,15 +8477,16 @@
       "category": "companions",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "كتب تراجم الصحابة؛ مناقب جعفر بن أبي طالب؛ https://sunnah.com/tirmidhi:3763",
+      "source": "صحيح البخاري، حديث 3709؛ باب مناقب جعفر بن أبي طالب",
       "evidence": {
-        "url": "https://sunnah.com/tirmidhi:3763",
-        "label": "Jafar flying; narration graded Hasan, but exact nickname still needs independent passage"
+        "url": "https://sunnah.com/bukhari/62/59",
+        "label": "صحيح البخاري، حديث 3709؛ باب مناقب جعفر بن أبي طالب"
       },
       "verification_detail": {
-        "level": "contextual_evidence_incomplete",
-        "review_date": "2026-11-11",
-        "note": "Jafar flying; narration graded Hasan, but exact nickname still needs independent passage"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Actual app question and answer compared with retrieved passages or indexed excerpts; prayer counts supported by secondary report quoting consensus, not independently checked in original book. Distractors not checked.",
+        "note": "كان ابن عمر يحيي ابن جعفر بقوله: السلام عليك يا ابن ذي الجناحين."
       }
     },
     {
