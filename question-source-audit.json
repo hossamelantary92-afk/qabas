@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -933,6 +933,12 @@
       "evidence": {
         "label": "Quran 108:1; Al-Kawthar",
         "url": "https://quran.com/108/1"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -944,6 +950,12 @@
       "evidence": {
         "label": "Quran 55:13; which favors",
         "url": "https://quran.com/ar-rahman/13"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -1558,6 +1570,12 @@
       "evidence": {
         "label": "Quran 103:1–2; by time",
         "url": "https://quran.com/103/1-2"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -1617,6 +1635,12 @@
       "evidence": {
         "label": "Quran 113/1 — directly reviewed 2026-11-11",
         "url": "https://quran.com/113/1"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -2790,6 +2814,12 @@
       "evidence": {
         "label": "Quran 114/3 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/114/3"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -2801,6 +2831,12 @@
       "evidence": {
         "label": "Quran 74/4 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/74/4"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -2812,6 +2848,12 @@
       "evidence": {
         "label": "Quran 6/59 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/6/59"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -2823,6 +2865,12 @@
       "evidence": {
         "label": "Quran 18/24 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/18/24"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -2834,6 +2882,12 @@
       "evidence": {
         "label": "Quran 2/222 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/2/222"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Prompt clarified or corrected following corpus comparison."
       }
     },
     {
@@ -3373,6 +3427,12 @@
       "evidence": {
         "label": "Quran 109/2 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/109/2"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -3384,6 +3444,12 @@
       "evidence": {
         "label": "Quran 1/5 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/1/5"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -3395,6 +3461,12 @@
       "evidence": {
         "label": "Quran 18/29 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/18/29"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -3406,6 +3478,12 @@
       "evidence": {
         "label": "Quran 35/28 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/35/28"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -3417,6 +3495,12 @@
       "evidence": {
         "label": "Quran 17/23 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/17/23"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -3940,6 +4024,12 @@
       "evidence": {
         "label": "Quran 94/1 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/94/1"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -3951,6 +4041,12 @@
       "evidence": {
         "label": "Quran 16/90 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/16/90"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -3962,6 +4058,12 @@
       "evidence": {
         "label": "Quran 9/51 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/9/51"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -3973,6 +4075,12 @@
       "evidence": {
         "label": "Quran 51/47 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/51/47"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -3984,6 +4092,12 @@
       "evidence": {
         "label": "Quran 46/15 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/46/15"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Prompt clarified or corrected following corpus comparison."
       }
     },
     {
@@ -4510,6 +4624,12 @@
       "evidence": {
         "label": "Quran 110/1 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/110/1"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -4521,6 +4641,12 @@
       "evidence": {
         "label": "Quran 65/2 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/65/2"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -4532,6 +4658,12 @@
       "evidence": {
         "label": "Quran 2/201 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/2/201"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -4543,6 +4675,12 @@
       "evidence": {
         "label": "Quran 54/17 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/54/17"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -4554,6 +4692,12 @@
       "evidence": {
         "label": "Quran 110/3 — source mapped and answer checked in 2026-11-11 editorial audit",
         "url": "https://quran.com/110/3"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -5097,6 +5241,12 @@
       "evidence": {
         "label": "Question v41 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/107/1"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -5108,6 +5258,12 @@
       "evidence": {
         "label": "Question v42 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/16/90"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -5119,6 +5275,12 @@
       "evidence": {
         "label": "Question v43 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/17/24"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -5130,6 +5292,12 @@
       "evidence": {
         "label": "Question v44 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/3/185"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Prompt clarified or corrected following corpus comparison."
       }
     },
     {
@@ -5141,6 +5309,12 @@
       "evidence": {
         "label": "Question v45 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/99/7"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -5723,6 +5897,12 @@
       "evidence": {
         "label": "Question v46 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/112/2"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -5734,6 +5914,12 @@
       "evidence": {
         "label": "Question v47 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/17/37"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -5745,6 +5931,12 @@
       "evidence": {
         "label": "Question v48 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/51/56"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -5756,6 +5948,12 @@
       "evidence": {
         "label": "Question v49 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/49/10"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -5767,6 +5965,12 @@
       "evidence": {
         "label": "Question v50 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/112/3"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -6343,6 +6547,12 @@
       "evidence": {
         "label": "Question v51 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/97/1"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -6354,6 +6564,12 @@
       "evidence": {
         "label": "Question v52 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/17/80"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -6365,6 +6581,12 @@
       "evidence": {
         "label": "Question v53 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/87/14"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -6376,6 +6598,12 @@
       "evidence": {
         "label": "Question v54 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/82/13"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
@@ -6387,6 +6615,12 @@
       "evidence": {
         "label": "Question v55 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/12/21"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer compared against numbered Arabic verses in user-supplied quran.json, using normalized string matching and manual inspection of Uthmani orthographic differences. File has 114 surahs and 6236 verses with consecutive verse numbering; independent edition authentication, difficulty and distractor review pending.",
+        "note": "Completion confirmed in referenced passage."
       }
     },
     {
