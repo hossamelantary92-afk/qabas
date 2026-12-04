@@ -11,7 +11,7 @@
     "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed. Six further substitutions prioritize historical significance and Arab heritage while retaining 50 questions.",
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check.",
-    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked."
+    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -1617,17 +1617,17 @@
     {
       "id": "x10",
       "category": "correct",
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة هود، الآية 37؛ https://quran.com/11/37",
+      "source": "الدرر السنية، أحاديث منتشرة لا تصح؛ https://dorar.net/fake-hadith?q=الإيمان",
       "evidence": {
-        "label": "Quran 11/37 — directly reviewed 2026-11-11",
-        "url": "https://quran.com/11/37"
+        "label": "Published specialist grading checked; not independent isnad authentication.",
+        "url": "https://dorar.net/fake-hadith?q=الإيمان"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Question and answer compared with retrieved Arabic Quran verse and context where needed; distractors and difficulty not independently reviewed in this batch."
+        "scope": "Published grading, prompt, answer and distractors reviewed."
       }
     },
     {
@@ -3027,15 +3027,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة يوسف، الآية 4؛ https://quran.com/12/4",
+      "source": "الدرر السنية، أحاديث منتشرة لا تصح؛ https://dorar.net/fake-hadith?q=الإيمان",
       "evidence": {
-        "label": "Quran 12/4 — primary text checked Nov 11 2026",
-        "url": "https://quran.com/12/4"
+        "label": "Published specialist grading checked; not independent isnad authentication.",
+        "url": "https://dorar.net/fake-hadith?q=الإيمان"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Published grading, prompt, answer and distractors reviewed."
       }
     },
     {
@@ -5200,17 +5200,17 @@
     {
       "id": "x34",
       "category": "correct",
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة مريم، الآية 7؛ https://quran.com/19/7؛ النص الكامل لسورة الكهف: https://quran.com/ar/al-kahf",
+      "source": "الدرر السنية، أحاديث منتشرة لا تصح؛ https://dorar.net/fake-hadith?q=رحمة&st=p",
       "evidence": {
-        "label": "Question x34 — documented primary text check on 2026-11-11",
-        "url": "https://quran.com/19/7"
+        "label": "Published specialist grading checked; not independent isnad authentication.",
+        "url": "https://dorar.net/fake-hadith?q=رحمة&st=p"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Published grading, prompt, answer and distractors reviewed."
       }
     },
     {
@@ -5955,15 +5955,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة النجم، الآية 49؛ https://quran.com/53/49؛ النص الكامل لسورة النجم: https://quran.com/ar/an-najm",
+      "source": "إسلام ويب، فتوى 8224؛ https://www.islamweb.net/ar/fatwa/print.php?id=8224",
       "evidence": {
-        "label": "Question x40 — documented primary text check on 2026-11-11",
-        "url": "https://quran.com/53/49"
+        "label": "Published specialist grading checked; not independent isnad authentication.",
+        "url": "https://www.islamweb.net/ar/fatwa/print.php?id=8224"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Published grading, prompt, answer and distractors reviewed."
       }
     },
     {
@@ -6609,15 +6609,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة يوسف، الآية 43؛ https://quran.com/12/43",
+      "source": "البيهقي، المدخل إلى السنن الكبرى، رقم 325؛ https://www.islamweb.net/ar/library/content/1037/251/",
       "evidence": {
-        "label": "Yusuf 12:43 explicitly describes seven fat cows eaten by seven lean cows.",
-        "url": "https://quran.com/12/43"
+        "label": "Published specialist grading checked; not independent isnad authentication.",
+        "url": "https://www.islamweb.net/ar/library/content/1037/251/"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Question, answer, cited verse and existing distractors reviewed."
+        "scope": "Published grading, prompt, answer and distractors reviewed."
       }
     },
     {
