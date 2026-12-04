@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -5523,12 +5523,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة المزمل، الآية 1؛ https://quran.com/73/1",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/73/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -5787,12 +5788,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البقرة، الآية 187؛ https://quran.com/2/187",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/2/187"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -6417,12 +6419,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البقرة، الآية 185؛ https://quran.com/2/185",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/2/185"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -6567,12 +6570,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة المدثر، الآية 2؛ https://quran.com/74/2",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/74/2"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -6727,12 +6731,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الكوثر، الآية 3؛ https://quran.com/108/3",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/108/3"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -6821,12 +6826,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الضحى، الآية 11؛ https://quran.com/93/11",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/93/11"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -6836,12 +6842,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة العلق، الآيات 6–7؛ https://quran.com/96/7",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/96/7"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -6851,12 +6858,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البقرة، الآية 43؛ https://quran.com/2/43",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/2/43"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7067,12 +7075,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البقرة، الآية 187؛ https://quran.com/2/187",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/2/187"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7152,12 +7161,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة ق، الآية 1؛ https://quran.com/50/1",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/50/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7167,12 +7177,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البقرة، الآية 98؛ https://quran.com/2/98",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/2/98"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7182,12 +7193,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الرعد، الآية 1؛ https://quran.com/13/1",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/13/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7368,12 +7380,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة النبأ، الآية 1؛ https://quran.com/78/1",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/78/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7383,12 +7396,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الأعلى، الآية 1؛ https://quran.com/87/1",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/87/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7398,12 +7412,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الحجر، الآية 9؛ https://quran.com/15/9",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/15/9"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7413,12 +7428,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة المعارج، الآية 19؛ https://quran.com/70/19",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/70/19"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7428,12 +7444,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البلد، الآية 1؛ https://quran.com/90/1",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/90/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7443,12 +7460,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة المعارج، الآية 1؛ https://quran.com/70/1",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/70/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7473,12 +7491,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الإسراء، الآية 36؛ https://quran.com/17/36",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/17/36"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7488,12 +7507,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الفيل، الآية 2؛ https://quran.com/105/2",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/105/2"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7518,12 +7538,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الأحزاب، الآية 56؛ https://quran.com/33/56",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/33/56"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7533,12 +7554,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الأعلى، الآية 9؛ https://quran.com/87/9",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/87/9"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7886,12 +7908,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة غافر، الآية 26؛ https://quran.com/40/26",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/40/26"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7901,12 +7924,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الفجر، الآية 1؛ https://quran.com/89/1",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/89/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7916,12 +7940,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة غافر، الآية 28؛ https://quran.com/40/28",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/40/28"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7946,12 +7971,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الحاقة، الآية 1؛ https://quran.com/69/1",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/69/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     },
     {
@@ -7961,12 +7987,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الجن، الآية 1؛ https://quran.com/72/1",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Arabic Quran passage retrieved and compared with the question and its recorded answer on 2026-12-04.",
         "url": "https://quran.com/72/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against cited Arabic Quran text; separate comprehensive distractor and difficulty review pending."
       }
     }
   ]
