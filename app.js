@@ -3,7 +3,7 @@ const escapeHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const TOPICS=[['seerah','السيرة النبوية','🌿'],['prophets','قصص الأنبياء','🌙'],['companions','الصحابة المشهورون','⭐'],['general','الثقافة الإسلامية','📚'],['verse','أكمل الآية','📖'],['hadith','أكمل الحديث','✒️'],['places','الأماكن والمعالم','🕌'],['ramadan','رمضان والمناسبات','🌟'],['quotes','من القائل؟','💬'],['correct','صحح المعلومة','✔️']];
 const GAMES=[['quiz','تحدي المعلومات','🎯','اختيار من أربع إجابات'],['guess','من أنا؟','❔','ثلاث تلميحات تكشف تدريجيًا'],['speed','تحدي الدقيقة','⏱️','أجب عن أكبر عدد في دقيقة'],['steal','خطف الإجابة','⚡','من يسبق للإجابة؟'],['flash','البطاقات التفاعلية','🃏','اكشف الإجابة وسجل النقاط']];
 const TOURNAMENT_GAMES=GAMES.filter(g=>g[0]!=='speed');
-// 1058 stored records: 1056 active, two withheld (c09, r04). See question-source-audit.json for individual provenance.
+// 1073 unique stored question IDs: 1071 active (static count), two withheld (c09, r04). See question-source-audit.json for individual provenance.
 const RAW=[
 ['p01','prophets',1,'من هو النبي الذي ابتلعه الحوت؟','يونس عليه السلام','سورة الصافات، الآيات 139–144','ذكر القرآن أن الحوت التقمه ثم نجّاه الله.'],
 ['p02','prophets',1,'من النبي الذي صنع الفلك بأمر الله؟','نوح عليه السلام','سورة هود، الآية 37','أمر الله نوحًا بصنع الفلك.'],
