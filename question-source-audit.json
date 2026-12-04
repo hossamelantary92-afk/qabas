@@ -12,7 +12,7 @@
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check. 2026-12-04: replaced six cross-category semantic duplicate prompts with directly checked Quran quotations; count unchanged.",
     "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged. 2026-12-04: five prompts replaced with major seerah milestones; count unchanged. 2026-12-04: five prompts replaced with Rashidun historical decisions; count unchanged. 2026-12-04: editorial difficulty review of 65 correction questions; 21 difficulty changes and 10 distractor sets revised. Source statuses unchanged.",
-    "prophets_editorial_curation": "2026-12-04: seven source-first additions on underrepresented prophets; flexible expansion target, quality first. 2026-12-04: five Quran-based additions on outcomes and lessons, batch 2. 2026-12-04: three additional questions on prophets' work, directly checked hadith."
+    "prophets_editorial_curation": "2026-12-04: seven source-first additions on underrepresented prophets; flexible expansion target, quality first. 2026-12-04: five Quran-based additions on outcomes and lessons, batch 2. 2026-12-04: three additional questions on prophets' work, directly checked hadith. 2026-12-04: five additional Quran-based questions, checked against original verses."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -20,7 +20,7 @@
     "withheld_pending_review": "Question excluded from the active library due to unresolved issues."
   },
   "counts": {
-    "source_directly_cross_checked_in_this_audit": 859,
+    "source_directly_cross_checked_in_this_audit": 864,
     "withheld_pending_review": 2,
     "source_identified_not_independently_cross_checked": 41
   },
@@ -14679,6 +14679,86 @@
         "level": "live_text_checked",
         "review_date": "2026-12-04",
         "scope": "Original Arabic text and answer checked; editorial difficulty estimate."
+      }
+    },
+    {
+      "id": "p136",
+      "category": "prophets",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة نوح، الآيات 5-9؛ https://quran.com/71/5-9",
+      "evidence": {
+        "label": "Arabic Quran text directly read on Quran.com",
+        "url": "https://quran.com/71/5-9"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Verse and answer checked; editorial difficulty estimate."
+      }
+    },
+    {
+      "id": "p137",
+      "category": "prophets",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة هود، الآية 52؛ https://quran.com/11/52",
+      "evidence": {
+        "label": "Arabic Quran text directly read on Quran.com",
+        "url": "https://quran.com/11/52"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Verse and answer checked; editorial difficulty estimate."
+      }
+    },
+    {
+      "id": "p138",
+      "category": "prophets",
+      "difficulty": 1,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة مريم، الآية 25؛ https://quran.com/19/25",
+      "evidence": {
+        "label": "Arabic Quran text directly read on Quran.com",
+        "url": "https://quran.com/19/25"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Verse and answer checked; editorial difficulty estimate."
+      }
+    },
+    {
+      "id": "p139",
+      "category": "prophets",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة البقرة، الآية 60؛ https://quran.com/2/60",
+      "evidence": {
+        "label": "Arabic Quran text directly read on Quran.com",
+        "url": "https://quran.com/2/60"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Verse and answer checked; editorial difficulty estimate."
+      }
+    },
+    {
+      "id": "p140",
+      "category": "prophets",
+      "difficulty": 3,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة ص، الآية 48؛ https://quran.com/38/48",
+      "evidence": {
+        "label": "Arabic Quran text directly read on Quran.com",
+        "url": "https://quran.com/38/48"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Verse and answer checked; editorial difficulty estimate."
       }
     }
   ]
