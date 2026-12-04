@@ -11,7 +11,7 @@
     "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed. Six further substitutions prioritize historical significance and Arab heritage while retaining 50 questions.",
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check.",
-    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged. 2026-12-04: five prompts replaced with major seerah milestones; count unchanged."
+    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged. 2026-12-04: five prompts replaced with major seerah milestones; count unchanged. 2026-12-04: five prompts replaced with Rashidun historical decisions; count unchanged."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -19,9 +19,9 @@
     "withheld_pending_review": "Question excluded from the active library due to unresolved issues."
   },
   "counts": {
-    "source_directly_cross_checked_in_this_audit": 839,
+    "source_directly_cross_checked_in_this_audit": 840,
     "withheld_pending_review": 2,
-    "source_identified_not_independently_cross_checked": 46
+    "source_identified_not_independently_cross_checked": 45
   },
   "records": [
     {
@@ -3011,14 +3011,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح البخاري، حديث 757؛ صفة الصلاة؛ https://sunnah.com/bukhari:757",
+      "source": "صحيح البخاري، حديث 4986؛ https://sunnah.com/bukhari:4986",
       "evidence": {
-        "label": "Arabic text confirms bowing before prostration.",
-        "url": "https://sunnah.com/bukhari:757"
+        "label": "Published Bukhari narration or retrieved excerpt supports answer.",
+        "url": "https://sunnah.com/bukhari:4986"
       },
       "verification_detail": {
         "level": "live_text_checked",
-        "review_date": "2026-12-04"
+        "review_date": "2026-12-04",
+        "scope": "Retrieved source excerpts and editorial question review."
       }
     },
     {
@@ -4514,15 +4515,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الإسراء، الآية 26؛ https://quran.com/17/26",
+      "source": "صحيح البخاري، حديث 3934؛ https://sunnah.com/bukhari:3934",
       "evidence": {
-        "label": "Question-answer wording checked against specific primary text",
-        "url": "https://quran.com/17/26"
+        "label": "Published Bukhari narration or retrieved excerpt supports answer.",
+        "url": "https://sunnah.com/bukhari:3934"
       },
       "verification_detail": {
         "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Question and answer compared against the cited specific Quran verse or canonical hadith text during focused verification; no inference from a generic topic page."
+        "review_date": "2026-12-04",
+        "scope": "Retrieved source excerpts and editorial question review."
       }
     },
     {
@@ -8749,15 +8750,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "القرآن الكريم، 17/70؛ https://quran.com/17/70",
+      "source": "صحيح البخاري، حديث 4987؛ https://sunnah.com/bukhari:4987",
       "evidence": {
-        "url": "https://quran.com/17/70",
-        "label": "Arabic Quran text inspected"
+        "label": "Published Bukhari narration or retrieved excerpt supports answer.",
+        "url": "https://sunnah.com/bukhari:4987"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Arabic verse directly checked; difficulty and distractors editorial estimates."
+        "scope": "Retrieved source excerpts and editorial question review."
       }
     },
     {
@@ -8765,15 +8766,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "القرآن الكريم، 39/18؛ https://quran.com/39/18",
+      "source": "صحيح البخاري، حديث 3700؛ https://sunnah.com/bukhari:3700",
       "evidence": {
-        "url": "https://quran.com/39/18",
-        "label": "Arabic Quran text inspected"
+        "label": "Published Bukhari narration or retrieved excerpt supports answer.",
+        "url": "https://sunnah.com/bukhari:3700"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Arabic verse directly checked; difficulty and distractors editorial estimates."
+        "scope": "Retrieved source excerpts and editorial question review."
       }
     },
     {
@@ -9588,16 +9589,16 @@
       "id": "x64",
       "category": "correct",
       "difficulty": 2,
-      "status": "source_identified_not_independently_cross_checked",
-      "source": "القرآن الكريم، 17/34؛ https://quran.com/17/34",
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "صحيح البخاري، حديث 1399؛ https://sunnah.com/bukhari:1399",
       "evidence": {
-        "url": "https://quran.com/17/34",
-        "label": "Quran reference identified"
+        "label": "Published Bukhari narration or retrieved excerpt supports answer.",
+        "url": "https://sunnah.com/bukhari:1399"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Correct-information reconstruction; independent passage check pending."
+        "scope": "Retrieved source excerpts and editorial question review."
       }
     },
     {
