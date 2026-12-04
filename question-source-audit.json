@@ -14,7 +14,7 @@
     "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged. 2026-12-04: five prompts replaced with major seerah milestones; count unchanged. 2026-12-04: five prompts replaced with Rashidun historical decisions; count unchanged. 2026-12-04: editorial difficulty review of 65 correction questions; 21 difficulty changes and 10 distractor sets revised. Source statuses unchanged. 2026-12-05: replaced x07 and x17 historical recall prompts with practical misconceptions; direct Arabic hadith checks; count unchanged. 2026-12-05: replaced x26, x30 with practical Quran-based misconception corrections; count unchanged. 2026-12-05: replaced x37 and x39 historical prompts with practical misconceptions supported by directly retrieved Muslim 2599 and 2605a; count unchanged. 2026-12-05: replaced x46 and x52 historical prompts with two popular attribution corrections, directly checked against Islamweb fatwa excerpts 7372 and 11395; no independent isnad analysis; count unchanged. 2026-12-05: replaced x56, x58 with practical corrections checked against retrieved Arabic hadith texts; count unchanged. 2026-12-05: replaced x59 with practical corrections checked against retrieved Bukhari 2400 and Muslim 2626 Arabic texts; count unchanged. 2026-12-05: replaced x62 with practical corrections checked against retrieved Arabic hadith texts; count unchanged. 2026-12-05: replaced x63 and x64 with practical corrections on proportionate response and kindness to relatives; checked Arabic text of Muslim 2587 and 2558a; count unchanged. 2026-12-05: three new Quran-based correction questions x66–x68, verse and tafsir excerpts retrieved and compared; total 68. 2026-12-05: added x69, x70, x71 after direct Arabic hadith checks; chapter heading checked for beginning a new voluntary prayer after iqamah. 2026-12-05: added x72, x74 after direct Arabic primary text checks. 2026-12-05: added x73, x75 after checking retrieved sources; attribution ruling is secondary evidence. 2026-12-05: added x76, x77, x78, x80 after primary text review; count 79. 2026-12-05: added x79 from directly inspected Quran 2:188 and tafsir excerpt; refined six existing prompts and alternatives; no new independent verification claimed for those six. 2026-12-05: refined 10 prompts and alternatives, with difficulty reassessment; editorial only, no new source verification.",
     "prophets_editorial_curation": "2026-12-04: seven source-first additions on underrepresented prophets; flexible expansion target, quality first. 2026-12-04: five Quran-based additions on outcomes and lessons, batch 2. 2026-12-04: three additional questions on prophets' work, directly checked hadith. 2026-12-04: five additional Quran-based questions, checked against original verses. 2026-12-04: five additional Quran-based questions, batch 5; flexible target 145 rather than forcing 150.",
     "companions_editorial_curation": "2026-12-04: two new questions on Bilal and Umm Sulaym from directly checked Bukhari narrations. 2026-12-04: three additions on Asma, Umm Atiyya and Umm Salama; Arabic originals directly checked.",
-    "seerah_editorial_curation": "82 questions registered; 27 marked directly cross-checked across recorded passes; 55 pending. This pass: Bukhari 3905, 3906, 3887, 40."
+    "seerah_editorial_curation": "82 questions registered; 37 marked directly cross-checked across recorded passes; 45 pending. Latest pass: ten Quran-based Badr, Uhud and Ahzab questions."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -22,8 +22,8 @@
     "withheld_pending_review": "Question excluded from the active library due to unresolved issues."
   },
   "counts": {
-    "source_directly_cross_checked_in_this_audit": 975,
-    "source_identified_not_independently_cross_checked": 96,
+    "source_directly_cross_checked_in_this_audit": 985,
+    "source_identified_not_independently_cross_checked": 86,
     "withheld_pending_review": 2
   },
   "records": [
@@ -16596,11 +16596,15 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "القرآن الكريم؛ https://quran.com/8/41",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/8/41"
       }
     },
     {
@@ -16620,11 +16624,15 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "القرآن الكريم؛ https://quran.com/8/9",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/8/9"
       }
     },
     {
@@ -16632,11 +16640,15 @@
       "category": "seerah",
       "difficulty": 1,
       "source": "القرآن الكريم؛ https://quran.com/3/123",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/3/123"
       }
     },
     {
@@ -16668,11 +16680,15 @@
       "category": "seerah",
       "difficulty": 1,
       "source": "القرآن الكريم، آل عمران 121–175؛ https://quran.com/3/121",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/3/123"
       }
     },
     {
@@ -16680,11 +16696,15 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "القرآن الكريم، آل عمران 152؛ https://quran.com/3/152",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/3/152"
       }
     },
     {
@@ -16692,11 +16712,15 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "القرآن الكريم، آل عمران 155؛ https://quran.com/3/155",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/3/155"
       }
     },
     {
@@ -16704,11 +16728,15 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "القرآن الكريم، آل عمران 159؛ https://quran.com/3/159",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/3/159"
       }
     },
     {
@@ -16716,11 +16744,15 @@
       "category": "seerah",
       "difficulty": 1,
       "source": "القرآن الكريم؛ https://quran.com/33/9",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/33/9"
       }
     },
     {
@@ -16728,11 +16760,15 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "القرآن الكريم؛ https://quran.com/33/9",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/33/9"
       }
     },
     {
@@ -16764,11 +16800,15 @@
       "category": "seerah",
       "difficulty": 3,
       "source": "القرآن الكريم؛ https://quran.com/33/22",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared question and answer with retrieved verse and, where historical context is needed, accompanying tafsir excerpt."
+      },
+      "evidence": {
+        "label": "Quran Arabic verse and contextual Ibn Kathir excerpt retrieved via Quran.com",
+        "url": "https://quran.com/33/22"
       }
     },
     {
