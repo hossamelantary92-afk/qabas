@@ -11,7 +11,7 @@
     "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed. Six further substitutions prioritize historical significance and Arab heritage while retaining 50 questions.",
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check.",
-    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged."
+    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -2293,16 +2293,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الأحزاب، الآية 37؛ https://quran.com/33/37",
+      "source": "صحيح البخاري، حديث 2444؛ https://sunnah.com/bukhari:2444",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://quran.com/33/37"
+        "label": "Arabic primary hadith text checked.",
+        "url": "https://sunnah.com/bukhari:2444"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
-        "note": "33:37 explicitly names Zayd; no Zayd occurrence in surah 6."
+        "scope": "Primary text, prompt, answer, distractors checked."
       }
     },
     {
@@ -3057,18 +3056,17 @@
     {
       "id": "x20",
       "category": "correct",
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الكهف، الآيات 83–99؛ https://quran.com/18/83",
+      "source": "صحيح البخاري، حديث 6114؛ https://sunnah.com/bukhari:6114",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://quran.com/18/83"
+        "label": "Arabic primary hadith text checked.",
+        "url": "https://sunnah.com/bukhari:6114"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
-        "note": "18:83 explicitly introduces Dhu al-Qarnayn; no matching title in surah 19."
+        "scope": "Primary text, prompt, answer, distractors checked."
       }
     },
     {
@@ -6658,17 +6656,17 @@
     {
       "id": "x45",
       "category": "correct",
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة العنكبوت، الآية 39؛ https://quran.com/29/39",
+      "source": "صحيح مسلم، حديث 2564c؛ https://sunnah.com/muslim:2564c",
       "evidence": {
-        "label": "Al-Ankabut 29:39 explicitly names Qarun.",
-        "url": "https://quran.com/29/39"
+        "label": "Arabic primary hadith text checked.",
+        "url": "https://sunnah.com/muslim:2564c"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Question, answer, cited verse and existing distractors reviewed."
+        "scope": "Primary text, prompt, answer, distractors checked."
       }
     },
     {
@@ -8057,15 +8055,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة المؤمنون، الآية 12؛ https://quran.com/23/12",
+      "source": "صحيح مسلم، حديث 2607a؛ https://sunnah.com/muslim:2607a",
       "evidence": {
-        "label": "23:12 confirms creation from an extract of clay.",
-        "url": "https://quran.com/23/12"
+        "label": "Arabic primary hadith text checked.",
+        "url": "https://sunnah.com/muslim:2607a"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
+        "scope": "Primary text, prompt, answer, distractors checked."
       }
     },
     {
@@ -8793,15 +8791,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "التكوير 1؛ الانفطار 1؛ https://quran.com/81/1",
+      "source": "صحيح مسلم، حديث 1017a؛ https://sunnah.com/muslim:1017a",
       "evidence": {
-        "label": "Both openings compared with 82:1.",
-        "url": "https://quran.com/81/1"
+        "label": "Arabic primary hadith text checked.",
+        "url": "https://sunnah.com/muslim:1017a"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Primary text, question, answer, distractors checked; difficulty pending."
+        "scope": "Primary text, prompt, answer, distractors checked."
       }
     },
     {
