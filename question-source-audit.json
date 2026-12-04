@@ -14,7 +14,7 @@
     "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged. 2026-12-04: five prompts replaced with major seerah milestones; count unchanged. 2026-12-04: five prompts replaced with Rashidun historical decisions; count unchanged. 2026-12-04: editorial difficulty review of 65 correction questions; 21 difficulty changes and 10 distractor sets revised. Source statuses unchanged. 2026-12-05: replaced x07 and x17 historical recall prompts with practical misconceptions; direct Arabic hadith checks; count unchanged. 2026-12-05: replaced x26, x30 with practical Quran-based misconception corrections; count unchanged. 2026-12-05: replaced x37 and x39 historical prompts with practical misconceptions supported by directly retrieved Muslim 2599 and 2605a; count unchanged. 2026-12-05: replaced x46 and x52 historical prompts with two popular attribution corrections, directly checked against Islamweb fatwa excerpts 7372 and 11395; no independent isnad analysis; count unchanged. 2026-12-05: replaced x56, x58 with practical corrections checked against retrieved Arabic hadith texts; count unchanged. 2026-12-05: replaced x59 with practical corrections checked against retrieved Bukhari 2400 and Muslim 2626 Arabic texts; count unchanged. 2026-12-05: replaced x62 with practical corrections checked against retrieved Arabic hadith texts; count unchanged. 2026-12-05: replaced x63 and x64 with practical corrections on proportionate response and kindness to relatives; checked Arabic text of Muslim 2587 and 2558a; count unchanged. 2026-12-05: three new Quran-based correction questions x66–x68, verse and tafsir excerpts retrieved and compared; total 68. 2026-12-05: added x69, x70, x71 after direct Arabic hadith checks; chapter heading checked for beginning a new voluntary prayer after iqamah. 2026-12-05: added x72, x74 after direct Arabic primary text checks. 2026-12-05: added x73, x75 after checking retrieved sources; attribution ruling is secondary evidence. 2026-12-05: added x76, x77, x78, x80 after primary text review; count 79. 2026-12-05: added x79 from directly inspected Quran 2:188 and tafsir excerpt; refined six existing prompts and alternatives; no new independent verification claimed for those six. 2026-12-05: refined 10 prompts and alternatives, with difficulty reassessment; editorial only, no new source verification.",
     "prophets_editorial_curation": "2026-12-04: seven source-first additions on underrepresented prophets; flexible expansion target, quality first. 2026-12-04: five Quran-based additions on outcomes and lessons, batch 2. 2026-12-04: three additional questions on prophets' work, directly checked hadith. 2026-12-04: five additional Quran-based questions, checked against original verses. 2026-12-04: five additional Quran-based questions, batch 5; flexible target 145 rather than forcing 150.",
     "companions_editorial_curation": "2026-12-04: two new questions on Bilal and Umm Sulaym from directly checked Bukhari narrations. 2026-12-04: three additions on Asma, Umm Atiyya and Umm Salama; Arabic originals directly checked.",
-    "seerah_editorial_curation": "82 questions registered; 70 marked directly cross-checked across recorded passes; 12 pending. Latest pass: 12 family life, character and dealings questions; Bukhari 2306 corrected."
+    "seerah_editorial_curation": "82 questions registered; 82 marked directly cross-checked across recorded passes. Final pass: 12 records, with six source or wording refinements. Prior audit statuses retained; runtime and final editorial tests pending."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -22,8 +22,8 @@
     "withheld_pending_review": "Question excluded from the active library due to unresolved issues."
   },
   "counts": {
-    "source_directly_cross_checked_in_this_audit": 1018,
-    "source_identified_not_independently_cross_checked": 53,
+    "source_directly_cross_checked_in_this_audit": 1030,
+    "source_identified_not_independently_cross_checked": 41,
     "withheld_pending_review": 2
   },
   "records": [
@@ -16607,12 +16607,16 @@
       "id": "sir032",
       "category": "seerah",
       "difficulty": 1,
-      "source": "القرآن الكريم؛ https://quran.com/8",
-      "status": "source_identified_not_independently_cross_checked",
+      "source": "القرآن الكريم، سورة الأنفال؛ https://quran.com/8 ؛ تفسير ابن كثير؛ https://quran.ksu.edu.sa/tafseer/katheer/sura8-aya1.html",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura8-aya1.html"
       }
     },
     {
@@ -16635,12 +16639,16 @@
       "id": "sir034",
       "category": "seerah",
       "difficulty": 2,
-      "source": "القرآن الكريم؛ https://quran.com/8/7",
-      "status": "source_identified_not_independently_cross_checked",
+      "source": "الأنفال 7 وتفسير الطبري؛ https://quran.ksu.edu.sa/tafseer/tabary/sura8-aya7.html",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura8-aya7.html"
       }
     },
     {
@@ -16680,11 +16688,15 @@
       "category": "seerah",
       "difficulty": 3,
       "source": "صحيح مسلم، حديث 1763؛ https://sunnah.com/muslim:1763",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://sunnah.com/muslim:1763"
       }
     },
     {
@@ -16692,11 +16704,15 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "صحيح البخاري، حديث 4043؛ https://sunnah.com/bukhari:4043",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://sunnah.com/bukhari:4043"
       }
     },
     {
@@ -16799,12 +16815,16 @@
       "id": "sir045",
       "category": "seerah",
       "difficulty": 2,
-      "source": "تفسير ابن كثير؛ https://quran.com/en/33:9/tafsirs/en-tafisr-ibn-kathir",
-      "status": "source_identified_not_independently_cross_checked",
+      "source": "صحيح البخاري 4104؛ https://sunnah.com/bukhari:4104",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://sunnah.com/bukhari:4104"
       }
     },
     {
@@ -16812,11 +16832,15 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "صحيح البخاري 4101؛ https://sunnah.com/bukhari:4101",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://sunnah.com/bukhari:4101"
       }
     },
     {
@@ -17080,23 +17104,31 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "صحيح البخاري 45؛ https://sunnah.com/bukhari:45",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://sunnah.com/bukhari:45"
       }
     },
     {
       "id": "sir064",
       "category": "seerah",
       "difficulty": 2,
-      "source": "صحيح البخاري 1741؛ https://sunnah.com/bukhari:1741",
-      "status": "source_identified_not_independently_cross_checked",
+      "source": "صحيح البخاري 67؛ https://sunnah.com/bukhari:67",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://sunnah.com/bukhari:67"
       }
     },
     {
@@ -17104,11 +17136,15 @@
       "category": "seerah",
       "difficulty": 2,
       "source": "صحيح البخاري 1741؛ https://sunnah.com/bukhari:1741",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://sunnah.com/bukhari:1741"
       }
     },
     {
@@ -17148,35 +17184,47 @@
       "category": "seerah",
       "difficulty": 1,
       "source": "القرآن الكريم، الضحى 6؛ https://quran.com/93/6",
-      "status": "source_identified_not_independently_cross_checked",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://quran.com/93/6"
       }
     },
     {
       "id": "sir069",
       "category": "seerah",
       "difficulty": 2,
-      "source": "صحيح البخاري 5101؛ https://sunnah.com/bukhari:5101؛ سيرة ابن هشام، ذكر رضاعه ﷺ",
-      "status": "source_identified_not_independently_cross_checked",
+      "source": "صحيح البخاري 5101؛ https://sunnah.com/bukhari:5101",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://sunnah.com/bukhari:5101"
       }
     },
     {
       "id": "sir070",
       "category": "seerah",
       "difficulty": 2,
-      "source": "صحيح مسلم 162a؛ https://sunnah.com/muslim:162a",
-      "status": "source_identified_not_independently_cross_checked",
+      "source": "صحيح مسلم 162c؛ https://sunnah.com/muslim:162c",
+      "status": "source_directly_cross_checked_in_this_audit",
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
+        "level": "live_text_checked",
         "review_date": "2026-12-05",
-        "scope": "Source link recorded; editorial and structural review performed; independent source comparison pending."
+        "scope": "Compared prompt and answer to retrieved passage; where needed narrowed wording or corrected reference."
+      },
+      "evidence": {
+        "label": "Retrieved Quran/tafsir or Sahih hadith passage",
+        "url": "https://sunnah.com/muslim:162c"
       }
     },
     {
