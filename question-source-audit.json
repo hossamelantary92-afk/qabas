@@ -11,7 +11,7 @@
     "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed. Six further substitutions prioritize historical significance and Arab heritage while retaining 50 questions.",
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check.",
-    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending."
+    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -908,18 +908,17 @@
     {
       "id": "x05",
       "category": "correct",
-      "difficulty": 3,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة البقرة، الآية 185؛ https://quran.com/2/185",
+      "source": "صحيح مسلم، حديث 277؛ https://sunnah.com/muslim:277",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://quran.com/2/185"
+        "url": "https://sunnah.com/muslim:277",
+        "label": "Retrieved source excerpt supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
-        "note": "Full uploaded Quran corpus: Ramadan occurs at 2:185, not in surah Yusuf."
+        "scope": "Source excerpt checked for correction; distractors and difficulty editorial estimates."
       }
     },
     {
@@ -1604,15 +1603,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "ترتيب الشهور الهجرية؛ https://quran.com/9/36؛ https://www.timeanddate.com/calendar/islamic-calendar.html",
+      "source": "صحيح البخاري، حديث 137؛ https://sunnah.com/bukhari:137",
       "evidence": {
-        "url": "https://www.timeanddate.com/calendar/islamic-calendar.html",
-        "label": "Specific original or official reference supporting the question's narrow claim"
+        "url": "https://sunnah.com/bukhari:137",
+        "label": "Retrieved source excerpt supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Focused batch source check"
+        "review_date": "2026-12-04",
+        "scope": "Source excerpt checked for correction; distractors and difficulty editorial estimates."
       }
     },
     {
@@ -3745,17 +3744,17 @@
     {
       "id": "x23",
       "category": "correct",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة لقمان، الآية 12؛ https://quran.com/31/12",
+      "source": "صحيح مسلم، حديث 684c؛ https://sunnah.com/muslim:684c",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://quran.com/31/12"
+        "url": "https://sunnah.com/muslim:684c",
+        "label": "Retrieved source excerpt supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Source excerpt checked for correction; distractors and difficulty editorial estimates."
       }
     },
     {
@@ -5172,17 +5171,17 @@
     {
       "id": "x32",
       "category": "correct",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الفيل، الآيات 1–5؛ https://quran.com/105/1",
+      "source": "صحيح مسلم، حديث 482؛ https://sunnah.com/muslim:482",
       "evidence": {
-        "label": "Question x32 — documented primary text check on 2026-11-11",
-        "url": "https://quran.com/105/1"
+        "url": "https://sunnah.com/muslim:482",
+        "label": "Retrieved source excerpt supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Source excerpt checked for correction; distractors and difficulty editorial estimates."
       }
     },
     {
@@ -5190,15 +5189,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة القصص، الآية 4؛ مواضع كثيرة؛ https://quran.com/28/4",
+      "source": "صحيح البخاري، حديث 757؛ https://sunnah.com/bukhari:757",
       "evidence": {
-        "label": "Question x33 — documented primary text check on 2026-11-11",
-        "url": "https://quran.com/28/4"
+        "url": "https://sunnah.com/bukhari:757",
+        "label": "Retrieved source excerpt supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Source excerpt checked for correction; distractors and difficulty editorial estimates."
       }
     },
     {
@@ -5220,17 +5219,17 @@
     {
       "id": "x35",
       "category": "correct",
-      "difficulty": 2,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الأعراف، الآيات 46–48؛ https://quran.com/7/46",
+      "source": "صحيح البخاري، حديث 1117؛ https://sunnah.com/bukhari:1117",
       "evidence": {
-        "label": "Question x35 — documented primary text check on 2026-11-11",
-        "url": "https://quran.com/7/46"
+        "url": "https://sunnah.com/bukhari:1117",
+        "label": "Retrieved source excerpt supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Source excerpt checked for correction; distractors and difficulty editorial estimates."
       }
     },
     {
@@ -6627,17 +6626,20 @@
     {
       "id": "x43",
       "category": "correct",
-      "difficulty": 2,
+      "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة ص، الآية 17؛ https://quran.com/38/17",
+      "source": "سورة المائدة، الآية 6؛ https://quran.com/5/6؛ دار الإفتاء المصرية، فتوى 16540؛ https://www.dar-alifta.org/ar/Fatwa/Details/16540/",
       "evidence": {
-        "label": "Sad 38:17 explicitly names Dawud.",
-        "url": "https://quran.com/38/17"
+        "url": "https://quran.com/5/6",
+        "label": "Retrieved source excerpt supports correction",
+        "additional_urls": [
+          "https://www.dar-alifta.org/ar/Fatwa/Details/16540/"
+        ]
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Question, answer, cited verse and existing distractors reviewed."
+        "scope": "Source excerpt checked for correction; distractors and difficulty editorial estimates."
       }
     },
     {
@@ -6645,15 +6647,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة القصص، الآية 6؛ https://quran.com/28/6",
+      "source": "صحيح البخاري، حديث 689؛ https://sunnah.com/bukhari:689",
       "evidence": {
-        "label": "Al-Qasas 28:6 explicitly names Haman.",
-        "url": "https://quran.com/28/6"
+        "url": "https://sunnah.com/bukhari:689",
+        "label": "Retrieved source excerpt supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Question, answer, cited verse and existing distractors reviewed."
+        "scope": "Source excerpt checked for correction; distractors and difficulty editorial estimates."
       }
     },
     {
