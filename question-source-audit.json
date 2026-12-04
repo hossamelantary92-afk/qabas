@@ -11,7 +11,7 @@
     "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed. Six further substitutions prioritize historical significance and Arab heritage while retaining 50 questions.",
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check.",
-    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged."
+    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged. 2026-12-04: five prompts replaced with major seerah milestones; count unchanged."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -1571,15 +1571,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة البقرة، الآية 255؛ https://quran.com/2/255",
+      "source": "الأنفال 41؛ تفسير الطبري؛ https://quran.com/ar/8%3A41/tafsirs/ar-tafsir-al-tabari",
       "evidence": {
-        "label": "Quran 2/255 — directly reviewed 2026-11-11",
-        "url": "https://quran.com/2/255"
+        "label": "Retrieved primary text or tafsir supports answer.",
+        "url": "https://quran.com/ar/8%3A41/tafsirs/ar-tafsir-al-tabari"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Retrieved source, question, answer and distractors reviewed."
       }
     },
     {
@@ -4448,17 +4448,17 @@
     {
       "id": "x26",
       "category": "correct",
-      "difficulty": 1,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الكافرون، الآية 6؛ https://quran.com/109/6",
+      "source": "آل عمران 152؛ تفسير ابن كثير؛ https://quran.com/3/152",
       "evidence": {
-        "label": "Quran 109/6 — source mapped and answer checked in 2026-11-11 editorial audit",
-        "url": "https://quran.com/109/6"
+        "label": "Retrieved primary text or tafsir supports answer.",
+        "url": "https://quran.com/3/152"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Retrieved source, question, answer and distractors reviewed."
       }
     },
     {
@@ -7301,17 +7301,17 @@
     {
       "id": "x46",
       "category": "correct",
-      "difficulty": 1,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الدخان، الآية 3؛ https://quran.com/44/3",
+      "source": "الأحزاب 9؛ تفسير ابن كثير؛ https://quran.com/ar/33%3A9/tafsirs/ar-tafsir-ibn-kathir",
       "evidence": {
-        "label": "44:3 confirms the quoted blessed-night wording.",
-        "url": "https://quran.com/44/3"
+        "label": "Retrieved primary text or tafsir supports answer.",
+        "url": "https://quran.com/ar/33%3A9/tafsirs/ar-tafsir-ibn-kathir"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
+        "scope": "Retrieved source, question, answer and distractors reviewed."
       }
     },
     {
@@ -8029,15 +8029,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة المائدة، الآية 114؛ https://quran.com/5/114",
+      "source": "صحيح البخاري 2731–2732؛ https://sunnah.com/bukhari:2731",
       "evidence": {
-        "label": "5:114 confirms Isa's supplication for a table from heaven.",
-        "url": "https://quran.com/5/114"
+        "label": "Retrieved primary text or tafsir supports answer.",
+        "url": "https://sunnah.com/bukhari:2731"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
+        "scope": "Retrieved source, question, answer and distractors reviewed."
       }
     },
     {
@@ -8715,17 +8715,17 @@
     {
       "id": "x56",
       "category": "correct",
-      "difficulty": 1,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة النجم، الآيات 3–4؛ https://quran.com/53/3",
+      "source": "صحيح مسلم 1780a؛ https://sunnah.com/muslim:1780",
       "evidence": {
-        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
-        "url": "https://quran.com/53/3"
+        "label": "Retrieved primary text or tafsir supports answer.",
+        "url": "https://sunnah.com/muslim:1780"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
+        "scope": "Retrieved source, question, answer and distractors reviewed."
       }
     },
     {
