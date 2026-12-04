@@ -11,7 +11,8 @@
     "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed. Six further substitutions prioritize historical significance and Arab heritage while retaining 50 questions.",
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check. 2026-12-04: replaced six cross-category semantic duplicate prompts with directly checked Quran quotations; count unchanged.",
-    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged. 2026-12-04: five prompts replaced with major seerah milestones; count unchanged. 2026-12-04: five prompts replaced with Rashidun historical decisions; count unchanged. 2026-12-04: editorial difficulty review of 65 correction questions; 21 difficulty changes and 10 distractor sets revised. Source statuses unchanged."
+    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged. 2026-12-04: five prompts replaced with major seerah milestones; count unchanged. 2026-12-04: five prompts replaced with Rashidun historical decisions; count unchanged. 2026-12-04: editorial difficulty review of 65 correction questions; 21 difficulty changes and 10 distractor sets revised. Source statuses unchanged.",
+    "prophets_editorial_curation": "2026-12-04: seven source-first additions on underrepresented prophets; flexible expansion target, quality first."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -19,7 +20,7 @@
     "withheld_pending_review": "Question excluded from the active library due to unresolved issues."
   },
   "counts": {
-    "source_directly_cross_checked_in_this_audit": 844,
+    "source_directly_cross_checked_in_this_audit": 851,
     "withheld_pending_review": 2,
     "source_identified_not_independently_cross_checked": 41
   },
@@ -14438,6 +14439,118 @@
         "level": "live_text_checked",
         "review_date": "2026-12-04",
         "scope": "Verse, speaker, answer and distractors reviewed."
+      }
+    },
+    {
+      "id": "p121",
+      "category": "prophets",
+      "difficulty": 1,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة البقرة، الآية 31؛ https://quran.com/2/31",
+      "evidence": {
+        "label": "Arabic Quran verse retrieved and read",
+        "url": "https://quran.com/2/31"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Source-first enrichment; answer and distractors reviewed."
+      }
+    },
+    {
+      "id": "p122",
+      "category": "prophets",
+      "difficulty": 1,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة البقرة، الآية 37؛ https://quran.com/2/37",
+      "evidence": {
+        "label": "Arabic Quran verse retrieved and read",
+        "url": "https://quran.com/2/37"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Source-first enrichment; answer and distractors reviewed."
+      }
+    },
+    {
+      "id": "p123",
+      "category": "prophets",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة البقرة، الآية 127؛ https://quran.com/2/127",
+      "evidence": {
+        "label": "Arabic Quran verse retrieved and read",
+        "url": "https://quran.com/2/127"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Source-first enrichment; answer and distractors reviewed."
+      }
+    },
+    {
+      "id": "p124",
+      "category": "prophets",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة الصافات، الآية 112؛ https://quran.com/37/112",
+      "evidence": {
+        "label": "Arabic Quran verse retrieved and read",
+        "url": "https://quran.com/37/112"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Source-first enrichment; answer and distractors reviewed."
+      }
+    },
+    {
+      "id": "p125",
+      "category": "prophets",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة مريم، الآية 57؛ https://quran.com/19/57",
+      "evidence": {
+        "label": "Arabic Quran verse retrieved and read",
+        "url": "https://quran.com/19/57"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Source-first enrichment; answer and distractors reviewed."
+      }
+    },
+    {
+      "id": "p126",
+      "category": "prophets",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة مريم، الآيتان 13-14؛ https://quran.com/19/13-14",
+      "evidence": {
+        "label": "Arabic Quran verse retrieved and read",
+        "url": "https://quran.com/19/13-14"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Source-first enrichment; answer and distractors reviewed."
+      }
+    },
+    {
+      "id": "p127",
+      "category": "prophets",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "سورة مريم، الآية 53؛ https://quran.com/19/53",
+      "evidence": {
+        "label": "Arabic Quran verse retrieved and read",
+        "url": "https://quran.com/19/53"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Source-first enrichment; answer and distractors reviewed."
       }
     }
   ]
