@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration. 2026-12-04: 9 places questions checked against retrieved Saudipedia, UNESCO, Punjab Auqaf, mosque and university source excerpts; l24 deferred for more specific non-PDF evidence."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -660,8 +660,18 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة التوبة، الآية 40؛ صحيح البخاري، حديث 3905",
       "evidence": {
-        "label": "Sahih al-Bukhari 3905: cave on Mount Thawr during the Hijra",
-        "url": "https://sunnah.com/bukhari:3905"
+        "label": "Official source explicitly supports answer",
+        "url": "https://saudipedia.com/en/ghar-thawr",
+        "additional_urls": [
+          "https://sunnah.com/bukhari:3905"
+        ]
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
+        "note": "Article explicitly identifies cave and the migration refuge of Muhammad and Abu Bakr.",
+        "source_url": "https://saudipedia.com/en/ghar-thawr"
       }
     },
     {
@@ -2071,8 +2081,16 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سعوديبيديا، «مسجد القبلتين»؛ https://saudipedia.com/مسجد-القبلتين",
       "evidence": {
-        "label": "Saudipedia Qiblatayn Mosque",
-        "url": "https://saudipedia.com/مسجد-القبلتين"
+        "label": "Official source explicitly supports answer",
+        "url": "https://saudipedia.com/مسجد-القبلتين",
+        "additional_urls": []
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
+        "note": "The article explicitly locates the mosque in Medina.",
+        "source_url": "https://saudipedia.com/مسجد-القبلتين"
       }
     },
     {
@@ -4215,8 +4233,16 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سعوديبيديا، «غار حراء»؛ https://saudipedia.com/غار-حراء",
       "evidence": {
-        "label": "Saudipedia Hira Cave",
-        "url": "https://saudipedia.com/غار-حراء"
+        "label": "Official source explicitly supports answer",
+        "url": "https://saudipedia.com/غار-حراء",
+        "additional_urls": []
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
+        "note": "Article explicitly states cave is at summit of Jabal al-Nour.",
+        "source_url": "https://saudipedia.com/غار-حراء"
       }
     },
     {
@@ -4226,8 +4252,16 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "دائرة الأوقاف والشؤون الدينية في البنجاب، «Badshahi Mosque, Lahore»؛ https://auqaf.punjab.gov.pk/badshahi-mosque",
       "evidence": {
-        "label": "Punjab Auqaf Badshahi Mosque",
-        "url": "https://auqaf.punjab.gov.pk/badshahi-mosque"
+        "label": "Official source explicitly supports answer",
+        "url": "https://auqaf.punjab.gov.pk/badshahi-mosque",
+        "additional_urls": []
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
+        "note": "Punjab Auqaf explicitly locates the mosque in Lahore.",
+        "source_url": "https://auqaf.punjab.gov.pk/badshahi-mosque"
       }
     },
     {
@@ -4926,8 +4960,18 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "اليونسكو، «القيروان»، رقم 499؛ https://whc.unesco.org/ar/list/499",
       "evidence": {
-        "label": "UNESCO Kairouan",
-        "url": "https://whc.unesco.org/ar/list/499"
+        "label": "Official source explicitly supports answer",
+        "url": "https://whc.unesco.org/en/list/0499/",
+        "additional_urls": [
+          "https://whc.unesco.org/ar/list/499"
+        ]
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
+        "note": "UNESCO explicitly places Kairouan in central Tunisia.",
+        "source_url": "https://whc.unesco.org/en/list/0499/"
       }
     },
     {
@@ -5670,12 +5714,16 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "وزارة الأوقاف المغربية؛ مسجد الكتبية؛ https://whc.unesco.org/en/list/331",
       "evidence": {
-        "label": "Related context only; insufficient to prove exact assertion",
-        "url": "https://whc.unesco.org/en/list/331"
+        "label": "Official source explicitly supports answer",
+        "url": "https://whc.unesco.org/en/list/331",
+        "additional_urls": []
       },
       "verification_detail": {
-        "level": "contextual_evidence_incomplete",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
+        "note": "UNESCO specifically names Koutoubia Mosque and its 77 metre minaret as a landmark of Marrakesh.",
+        "source_url": "https://whc.unesco.org/en/list/331"
       }
     },
     {
@@ -7755,8 +7803,18 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "الجامعة المستنصرية، «المدرسة المستنصرية في بغداد»؛ https://uomustansiriyah.edu.iq/web_page.php?id_dept=221&lang=e&page_id=1300",
       "evidence": {
-        "label": "Al-Mustansiriyah University historic school",
-        "url": "https://uomustansiriyah.edu.iq/web_page.php?id_dept=221&lang=e&page_id=1300"
+        "label": "Official source explicitly supports answer",
+        "url": "https://uomustansiriyah.edu.iq/web_article.php?lang=en&post_id=634_191",
+        "additional_urls": [
+          "https://uomustansiriyah.edu.iq/web_page.php?id_dept=221&lang=e&page_id=1300"
+        ]
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
+        "note": "Mustansiriyah University describes the historical school as a landmark in Baghdad.",
+        "source_url": "https://uomustansiriyah.edu.iq/web_article.php?lang=en&post_id=634_191"
       }
     },
     {
@@ -7766,8 +7824,16 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "موقع جامع محمد الأمين، «مسجد محمد الأمين، ساحة الشهداء، بيروت»؛ https://aminemosque.com/",
       "evidence": {
-        "label": "Mohammad Al Amin Mosque Beirut",
-        "url": "https://aminemosque.com/"
+        "label": "Official source explicitly supports answer",
+        "url": "https://aminemosque.com/",
+        "additional_urls": []
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
+        "note": "Mosque website explicitly displays Beirut, Lebanon.",
+        "source_url": "https://aminemosque.com/"
       }
     },
     {
@@ -8458,8 +8524,16 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "اليونسكو؛ مدينة المساجد التاريخية في باجيرهات",
       "evidence": {
-        "label": "UNESCO Historic Mosque City of Bagerhat",
-        "url": "https://whc.unesco.org/en/list/321"
+        "label": "Official source explicitly supports answer",
+        "url": "https://whc.unesco.org/en/list/321",
+        "additional_urls": []
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved official source text or indexed excerpt; distractors and difficulty not independently reviewed.",
+        "note": "UNESCO identifies Shait-Gumbad among Bagerhat mosques in Bangladesh.",
+        "source_url": "https://whc.unesco.org/en/list/321"
       }
     },
     {
