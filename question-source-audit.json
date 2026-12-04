@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -734,8 +734,10 @@
         "url": "https://quran.com/2/185"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
+        "note": "Full uploaded Quran corpus: Ramadan occurs at 2:185, not in surah Yusuf."
       }
     },
     {
@@ -1508,8 +1510,10 @@
         "url": "https://quran.com/2/185"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
+        "note": "Full corpus search: Ramadan occurs once at 2:185."
       }
     },
     {
@@ -1523,8 +1527,10 @@
         "url": "https://quran.com/2/282"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
+        "note": "Full corpus word-count comparison: 2:282 has the highest count (128 whitespace-delimited words)."
       }
     },
     {
@@ -1924,8 +1930,10 @@
         "url": "https://quran.com/33/37"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
+        "note": "33:37 explicitly names Zayd; no Zayd occurrence in surah 6."
       }
     },
     {
@@ -2598,8 +2606,10 @@
         "url": "https://quran.com/18/83"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
+        "note": "18:83 explicitly introduces Dhu al-Qarnayn; no matching title in surah 19."
       }
     },
     {
@@ -4472,6 +4482,12 @@
       "evidence": {
         "label": "Five surah openings collectively reviewed; the count cannot be proven by just one verse",
         "url": "https://quran.com/72/1"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
+        "note": "All 114 opening verses searched: 72,109,112,113,114 begin with Qul."
       }
     },
     {
@@ -6061,8 +6077,10 @@
         "url": "https://quran.com/68/17"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Compared with user-supplied quran.json (114 surahs, 6236 numbered verses; structural completeness checked, independent edition authentication not performed).",
+        "note": "68:17 contains the quoted wording; no matching phrase in surah 27."
       }
     },
     {
