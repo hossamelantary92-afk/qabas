@@ -12,7 +12,8 @@
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check. 2026-12-04: replaced six cross-category semantic duplicate prompts with directly checked Quran quotations; count unchanged.",
     "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked. Fourth pass: five Quranic concepts replaced trivial prompts; Arabic verse text checked. 2026-12-04: five redundant Quran prompts replaced with sourced popular-hadith attribution corrections; total unchanged. 2026-12-04: five redundant prompts replaced with practical understanding of authentic hadith. 2026-12-04: five prompts replaced with practical misconceptions grounded in Sahih hadith; count unchanged. 2026-12-04: five prompts replaced with early seerah and migration comprehension; count unchanged. 2026-12-04: five prompts replaced with major seerah milestones; count unchanged. 2026-12-04: five prompts replaced with Rashidun historical decisions; count unchanged. 2026-12-04: editorial difficulty review of 65 correction questions; 21 difficulty changes and 10 distractor sets revised. Source statuses unchanged.",
-    "prophets_editorial_curation": "2026-12-04: seven source-first additions on underrepresented prophets; flexible expansion target, quality first. 2026-12-04: five Quran-based additions on outcomes and lessons, batch 2. 2026-12-04: three additional questions on prophets' work, directly checked hadith. 2026-12-04: five additional Quran-based questions, checked against original verses. 2026-12-04: five additional Quran-based questions, batch 5; flexible target 145 rather than forcing 150."
+    "prophets_editorial_curation": "2026-12-04: seven source-first additions on underrepresented prophets; flexible expansion target, quality first. 2026-12-04: five Quran-based additions on outcomes and lessons, batch 2. 2026-12-04: three additional questions on prophets' work, directly checked hadith. 2026-12-04: five additional Quran-based questions, checked against original verses. 2026-12-04: five additional Quran-based questions, batch 5; flexible target 145 rather than forcing 150.",
+    "companions_editorial_curation": "2026-12-04: two new questions on Bilal and Umm Sulaym from directly checked Bukhari narrations."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -20,7 +21,7 @@
     "withheld_pending_review": "Question excluded from the active library due to unresolved issues."
   },
   "counts": {
-    "source_directly_cross_checked_in_this_audit": 869,
+    "source_directly_cross_checked_in_this_audit": 871,
     "withheld_pending_review": 2,
     "source_identified_not_independently_cross_checked": 41
   },
@@ -14839,6 +14840,38 @@
         "level": "live_text_checked",
         "review_date": "2026-12-04",
         "scope": "Verse and answer checked; editorial difficulty estimate."
+      }
+    },
+    {
+      "id": "c122",
+      "category": "companions",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "صحيح البخاري، حديث 1149؛ https://sunnah.com/bukhari:1149",
+      "evidence": {
+        "label": "Arabic hadith text checked directly",
+        "url": "https://sunnah.com/bukhari:1149"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Original Arabic narration checked; distractors and difficulty editorially estimated."
+      }
+    },
+    {
+      "id": "c123",
+      "category": "companions",
+      "difficulty": 2,
+      "status": "source_directly_cross_checked_in_this_audit",
+      "source": "صحيح البخاري، حديث 3679؛ https://sunnah.com/bukhari:3679",
+      "evidence": {
+        "label": "Arabic hadith text checked directly",
+        "url": "https://sunnah.com/bukhari:3679"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Original Arabic narration checked; distractors and difficulty editorially estimated."
       }
     }
   ]
