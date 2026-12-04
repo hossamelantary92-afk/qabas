@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -28,6 +28,12 @@
       "evidence": {
         "label": "Quran 37:139–144; Yunus and the whale",
         "url": "https://quran.com/37/139-144"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -55,6 +61,12 @@
       "evidence": {
         "label": "Quran 21:68–69; Ibrahim and the fire",
         "url": "https://quran.com/21/68-69"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -66,6 +78,12 @@
       "evidence": {
         "label": "Quran 12:36–49; Yusuf interprets dreams",
         "url": "https://quran.com/12/36-49"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -77,6 +95,12 @@
       "evidence": {
         "label": "Quran 28:29–30; Musa called at Mount Tur",
         "url": "https://quran.com/28/29-30"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -136,6 +160,12 @@
       "evidence": {
         "label": "Quran 7:73; Salih and the she-camel",
         "url": "https://quran.com/7/73"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -147,6 +177,12 @@
       "evidence": {
         "label": "Quran 21:83; Ayyub's supplication",
         "url": "https://quran.com/21/83"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Wording or explanation refined to match passage."
       }
     },
     {
@@ -749,6 +785,12 @@
       "evidence": {
         "label": "Quran 27/18 — primary text checked Nov 11 2026",
         "url": "https://quran.com/27/18"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -760,6 +802,12 @@
       "evidence": {
         "label": "Quran 7/85 — directly reviewed 2026-11-11",
         "url": "https://quran.com/7/85"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -771,6 +819,12 @@
       "evidence": {
         "label": "Quran 19/7 — directly reviewed 2026-11-11",
         "url": "https://quran.com/19/7"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Wording or explanation refined to match passage."
       }
     },
     {
@@ -782,6 +836,12 @@
       "evidence": {
         "label": "Quran 34/10 — directly reviewed 2026-11-11",
         "url": "https://quran.com/34/10"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Wording or explanation refined to match passage."
       }
     },
     {
@@ -793,6 +853,12 @@
       "evidence": {
         "label": "Quran 28/7 — directly reviewed 2026-11-11",
         "url": "https://quran.com/28/7"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -1378,6 +1444,12 @@
       "evidence": {
         "label": "Quran 26/63 — directly reviewed 2026-11-11",
         "url": "https://quran.com/26/63"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -1389,6 +1461,12 @@
       "evidence": {
         "label": "Quran 21/89 — directly reviewed 2026-11-11",
         "url": "https://quran.com/21/89"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -1400,6 +1478,12 @@
       "evidence": {
         "label": "Quran 12/19 — directly reviewed 2026-11-11",
         "url": "https://quran.com/12/19"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -1411,6 +1495,12 @@
       "evidence": {
         "label": "Quran 29/14 — directly reviewed 2026-11-11",
         "url": "https://quran.com/29/14"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -1422,6 +1512,12 @@
       "evidence": {
         "label": "Quran 19/12 — directly reviewed 2026-11-11",
         "url": "https://quran.com/19/12"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -2016,6 +2112,12 @@
       "evidence": {
         "label": "Quran 17/3 — primary text checked Nov 11 2026",
         "url": "https://quran.com/17/3"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -2027,6 +2129,12 @@
       "evidence": {
         "label": "Quran 20/29 — primary text checked Nov 11 2026",
         "url": "https://quran.com/20/29"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -2038,6 +2146,12 @@
       "evidence": {
         "label": "Quran 38/44 — primary text checked Nov 11 2026",
         "url": "https://quran.com/38/44"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -2049,6 +2163,12 @@
       "evidence": {
         "label": "Quran 38/36 — primary text checked Nov 11 2026",
         "url": "https://quran.com/38/36"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -2645,6 +2765,12 @@
       "evidence": {
         "label": "Quran 7/143 — primary text checked Nov 11 2026",
         "url": "https://quran.com/7/143"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -2656,6 +2782,12 @@
       "evidence": {
         "label": "Quran 37/146 — primary text checked Nov 11 2026",
         "url": "https://quran.com/37/146"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -2667,6 +2799,12 @@
       "evidence": {
         "label": "Quran 19/10 — primary text checked Nov 11 2026",
         "url": "https://quran.com/19/10"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -2678,6 +2816,12 @@
       "evidence": {
         "label": "Quran 19/30 — primary text checked Nov 11 2026",
         "url": "https://quran.com/19/30"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -2689,6 +2833,12 @@
       "evidence": {
         "label": "Quran 12/84 — primary text checked Nov 11 2026",
         "url": "https://quran.com/12/84"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -3248,6 +3398,12 @@
       "evidence": {
         "label": "Question p31 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/26/83"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -3259,6 +3415,12 @@
       "evidence": {
         "label": "Question p32 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/26/128"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -3270,6 +3432,12 @@
       "evidence": {
         "label": "Question p33 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/21/79"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -3281,6 +3449,12 @@
       "evidence": {
         "label": "Question p34 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/19/55"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -3292,6 +3466,12 @@
       "evidence": {
         "label": "Question p35 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/37/102"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -4448,6 +4628,12 @@
       "evidence": {
         "label": "Question p41 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/38/42"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -4459,6 +4645,12 @@
       "evidence": {
         "label": "Question p42 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/26/165"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -4470,6 +4662,12 @@
       "evidence": {
         "label": "Question p43 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/19/42"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -4481,6 +4679,12 @@
       "evidence": {
         "label": "Question p44 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/27/21"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Wording or explanation refined to match passage."
       }
     },
     {
@@ -4492,6 +4696,12 @@
       "evidence": {
         "label": "Question p45 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/3/45"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -5071,6 +5281,12 @@
       "evidence": {
         "label": "Question p46 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/2/124"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -5082,6 +5298,12 @@
       "evidence": {
         "label": "Question p47 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/12/5"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -5093,6 +5315,12 @@
       "evidence": {
         "label": "Question p48 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/7/144"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -5104,6 +5332,12 @@
       "evidence": {
         "label": "Question p49 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/19/56"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Wording or explanation refined to match passage."
       }
     },
     {
@@ -5115,6 +5349,12 @@
       "evidence": {
         "label": "Question p50 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/27/19"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Wording or explanation refined to match passage."
       }
     },
     {
@@ -5693,6 +5933,12 @@
       "evidence": {
         "label": "Question p51 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/11/85"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -5704,6 +5950,12 @@
       "evidence": {
         "label": "Question p52 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/19/55"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -5715,6 +5967,12 @@
       "evidence": {
         "label": "Question p53 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/6/86"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Wording or explanation refined to match passage."
       }
     },
     {
@@ -5726,6 +5984,12 @@
       "evidence": {
         "label": "Question p54 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/37/125"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -5737,6 +6001,12 @@
       "evidence": {
         "label": "Question p55 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/5/46"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -6344,6 +6614,12 @@
       "evidence": {
         "label": "Question p56 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/14/35"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -6355,6 +6631,12 @@
       "evidence": {
         "label": "Question p57 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/3/39"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -6366,6 +6648,12 @@
       "evidence": {
         "label": "Question p58 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/26/169"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -6388,6 +6676,12 @@
       "evidence": {
         "label": "Question p60 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/11/88"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -6986,6 +7280,12 @@
       "evidence": {
         "label": "Question p61 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/11/56"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -6997,6 +7297,12 @@
       "evidence": {
         "label": "Question p62 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/21/85"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -7008,6 +7314,12 @@
       "evidence": {
         "label": "Question p63 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/12/51"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -7019,6 +7331,12 @@
       "evidence": {
         "label": "Question p64 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/23/50"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -7642,6 +7960,12 @@
       "evidence": {
         "label": "Question p67 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/26/127"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -7653,6 +7977,12 @@
       "evidence": {
         "label": "Question p68 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/2/87"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -7664,6 +7994,12 @@
       "evidence": {
         "label": "Question p69 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/28/11"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
@@ -7675,6 +8011,12 @@
       "evidence": {
         "label": "Question p70 — documented primary text check on 2026-11-11",
         "url": "https://quran.com/11/48"
+      },
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Manually compared with relevant passages and surrounding narrative in user-supplied Quran JSON. Orthographic edition not independently authenticated; distractors and difficulty not fully reviewed.",
+        "note": "Question and answer supported by narrative passage."
       }
     },
     {
