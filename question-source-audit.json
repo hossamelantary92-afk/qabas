@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -4683,12 +4683,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البقرة، الآية 258؛ https://quran.com/2/258",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Al-Baqarah 2:258 identifies the disputant without naming him.",
         "url": "https://quran.com/2/258"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
@@ -5216,12 +5217,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة البقرة، الآية 185؛ https://quran.com/2/185",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Al-Baqarah 2:185 explicitly mentions illness and travel.",
         "url": "https://quran.com/2/185"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
@@ -5286,12 +5288,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة القيامة، الآية 1؛ https://quran.com/75/1",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Al-Qiyamah 75:1 confirms the opening wording.",
         "url": "https://quran.com/75/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
@@ -5301,12 +5304,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة يوسف، الآية 43؛ https://quran.com/12/43",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Yusuf 12:43 explicitly describes seven fat cows eaten by seven lean cows.",
         "url": "https://quran.com/12/43"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
@@ -5316,12 +5320,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة ص، الآية 17؛ https://quran.com/38/17",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Sad 38:17 explicitly names Dawud.",
         "url": "https://quran.com/38/17"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
@@ -5331,12 +5336,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة القصص، الآية 6؛ https://quran.com/28/6",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Al-Qasas 28:6 explicitly names Haman.",
         "url": "https://quran.com/28/6"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
@@ -5346,12 +5352,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة العنكبوت، الآية 39؛ https://quran.com/29/39",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Al-Ankabut 29:39 explicitly names Qarun.",
         "url": "https://quran.com/29/39"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
@@ -5485,12 +5492,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة لقمان، الآية 6؛ https://quran.com/31/6",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Luqman 31:6 contains the quoted phrase.",
         "url": "https://quran.com/31/6"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
@@ -5530,12 +5538,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الكهف، الآية 13؛ https://quran.com/18/13",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Al-Kahf 18:13 contains the description of the believing youths.",
         "url": "https://quran.com/18/13"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
@@ -5545,12 +5554,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة المدثر، الآية 1؛ https://quran.com/74/1",
       "evidence": {
-        "label": "Source-to-answer editorial review and direct source URL; independent live full-text check pending",
+        "label": "Al-Muddaththir 74:1 confirms the opening wording.",
         "url": "https://quran.com/74/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question, answer, cited verse and existing distractors reviewed."
       }
     },
     {
