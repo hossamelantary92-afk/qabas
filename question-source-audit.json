@@ -4,7 +4,7 @@
   "repository": "hossamelantary92-afk/qabas",
   "purpose": "Transparent question-level provenance ledger, not an academic certification.",
   "scopes": {
-    "structural_validation": "1141 stored IDs expected, 1141 ledger records; runtime pending.",
+    "structural_validation": "1147 stored IDs expected, 1147 ledger records; runtime pending.",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
     "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending. 2026-12-04: nine more primary-text checks; narrowed four prompts and corrected references. Ibn Majah 2340 displayed as weak in the accessed edition; h36 remains pending corroboration. 2026-12-04: 25 previously unclassified records checked against retrieved Quran passages. No blanket certification. 2026-12-04: 7 records checked using supplied complete Quran JSON corpus; corpus integrity screened structurally, provenance not independently authenticated. 2026-12-04: 39 additional verse-completion questions compared with uploaded full Quran JSON; 3 prompts corrected/clarified, no change to answer count. 2026-12-04: 57 prophet questions manually compared with supplied Quran passages; seven wording/explanation refinements; ambiguous interpretation records remain pending. 2026-12-04: 54 Quran speaker questions compared with supplied verse text; q39 and q58 excluded pending interpretive review. Four wording/typing refinements. 2026-12-04: 43 general and true/false records compared with uploaded Quran corpus; eight text refinements. Juz indexing, Hajj timing, iftar terminology and Khidr identification deferred. 2026-12-04: 9 records checked against retrieved Arabic hadith text on Sunnah.com. Bukhari 4262 does not explicitly name Khalid in the Arabic matn; c02 and c10 await corroborating explicit narration. 2026-12-04: 10 companion records checked against retrieved hadith text or translation. 2026-12-04: 11 records matched after retrieving sources first; c13,c15,c24 pending corroboration.  2026-12-04: 6 records supported by directly retrieved hadith or biographical text; c13 and c31 deferred until full relevant evidence inspected. 2026-12-04: seven records checked against retrieved Hajj guide, Duha fatwa and Tirmidhi 745 excerpt; source strings reconciled with app; secondary fiqh evidence distinguished from primary narration. 2026-12-04: 9 places questions checked against retrieved Saudipedia, UNESCO, Punjab Auqaf, mosque and university source excerpts; l24 deferred for more specific non-PDF evidence. 2026-12-04: 8 hadith records checked against retrieved source text, two quotations corrected. Bukhari 2732 unavailable; c44 deferred. 2026-12-04: 6 records checked against retrieved Bukhari texts and Dorar reproductions of Muslim narrations; alternate evidence recorded. 2026-12-04: 5 records checked against retrieved hadith texts; supporting references added for c13 and c66. r58 and c44 deferred pending explicit supporting details. 2026-12-04: 4 records checked against retrieved Dorar Bukhari reproduction, Quran juz indices and Ibn Baz fatwa. c31 remains pending until explicit exoneration passage is inspected. 2026-12-04: 9 additional actual app question/answer comparisons against retrieved texts; p39 deferred for wording refinement. 2026-12-04: nine further question-answer checks, with five app record edits for wording or references. 2026-12-04: five additional question-answer checks; corrected source attribution, qualified two prompts and distinguished historical reports and fiqh from primary hadith. 2026-12-04: final nine active question-answer checks, including clarified prompts and evidence; 600 active records now marked live_text_checked. This does not certify distractors, difficulty, all alternative citations, or deployment. Prayer counts checked via secondary quotation of consensus. 2026-12-04: eight new questions authored after retrieval of eight Arabic Quran passages; not a blanket certification of legacy records. 2026-12-04: 12 newly authored questions compared with retrieved Arabic passages in Luqman 12–15, Al-Isra 23–27, Al-Furqan 64–67. 2026-12-04: ten new prophet story questions checked against retrieved Quran passages 28:23–28, 18:61,71,79,82 and 12:76. 2026-12-04: ten new prophet story questions checked against directly retrieved Arabic Quran verses 2:260,21:58,11:40,44,12:47–49,27:28,35. 2026-12-04: ten new questions checked against retrieved verses 38:44,19:3,5,11,3:49,26:149,155,11:88. 2026-12-04: eleven new questions checked against directly retrieved Quran verses 20:90,91,94; 12:83,87; 37:102,107; 11:81; 38:26; 34:11. 2026-12-04: eight newly authored questions compared with Arabic verses retrieved in this turn: 37:143–144,38:34,27:19,12:93,11:46,19:31,26:128–130. 2026-12-04: eight companion questions supported by retrieved Bukhari 3781,3811,3820 and Muslim 2473a passages. 2026-12-04: batch 9 six questions checked against retrieved Bukhari 3808–3810,3812–3813; older records not reverified in this batch. 2026-12-04: batch 10 seven questions checked against Arabic text of Bukhari 101,1466,324,2760 and Muslim 2450a,2452. Legacy verification labels not independently validated. 2026-12-04: batch 11 eight questions compared against retrieved Bukhari 3661,3674,3701. Corrected c66 to Bukhari 3702. Prior batches not independently reverified. Batch 12: Arabic text of Bukhari 3730,3749,3750,3751 inspected; c96 wording corrected against 3674; c66 reference confirmed against 3702. Legacy records not independently reverified.",
@@ -23,7 +23,7 @@
     "withheld_pending_review": "Question excluded from the active library due to unresolved issues."
   },
   "counts": {
-    "source_directly_cross_checked_in_this_audit": 1098,
+    "source_directly_cross_checked_in_this_audit": 1104,
     "source_identified_not_independently_cross_checked": 41,
     "withheld_pending_review": 2
   },
@@ -18506,6 +18506,102 @@
       "evidence": {
         "label": "Primary Quran or hadith reference",
         "url": "https://sunnah.com/muslim:1955a"
+      }
+    },
+    {
+      "id": "fiq069",
+      "category": "fiqh",
+      "difficulty": 1,
+      "source": "القرآن الكريم، النساء 4؛ https://quran.com/4/4",
+      "status": "source_directly_cross_checked_in_this_audit",
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-05",
+        "scope": "Compared question and answer with retrieved primary Quran or hadith text."
+      },
+      "evidence": {
+        "label": "Primary Quran or hadith reference",
+        "url": "https://quran.com/4/4"
+      }
+    },
+    {
+      "id": "fiq070",
+      "category": "fiqh",
+      "difficulty": 1,
+      "source": "القرآن الكريم، النساء 19؛ https://quran.com/4/19",
+      "status": "source_directly_cross_checked_in_this_audit",
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-05",
+        "scope": "Compared question and answer with retrieved primary Quran or hadith text."
+      },
+      "evidence": {
+        "label": "Primary Quran or hadith reference",
+        "url": "https://quran.com/4/19"
+      }
+    },
+    {
+      "id": "fiq071",
+      "category": "fiqh",
+      "difficulty": 1,
+      "source": "صحيح البخاري، حديث 5136؛ https://sunnah.com/bukhari:5136",
+      "status": "source_directly_cross_checked_in_this_audit",
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-05",
+        "scope": "Compared question and answer with retrieved primary Quran or hadith text."
+      },
+      "evidence": {
+        "label": "Primary Quran or hadith reference",
+        "url": "https://sunnah.com/bukhari:5136"
+      }
+    },
+    {
+      "id": "fiq072",
+      "category": "fiqh",
+      "difficulty": 2,
+      "source": "صحيح البخاري، حديث 5364؛ https://sunnah.com/bukhari:5364",
+      "status": "source_directly_cross_checked_in_this_audit",
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-05",
+        "scope": "Compared question and answer with retrieved primary Quran or hadith text."
+      },
+      "evidence": {
+        "label": "Primary Quran or hadith reference",
+        "url": "https://sunnah.com/bukhari:5364"
+      }
+    },
+    {
+      "id": "fiq073",
+      "category": "fiqh",
+      "difficulty": 1,
+      "source": "القرآن الكريم، البقرة 233؛ https://quran.com/2/233",
+      "status": "source_directly_cross_checked_in_this_audit",
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-05",
+        "scope": "Compared question and answer with retrieved primary Quran or hadith text."
+      },
+      "evidence": {
+        "label": "Primary Quran or hadith reference",
+        "url": "https://quran.com/2/233"
+      }
+    },
+    {
+      "id": "fiq074",
+      "category": "fiqh",
+      "difficulty": 2,
+      "source": "صحيح البخاري، حديث 2645؛ https://sunnah.com/bukhari:2645",
+      "status": "source_directly_cross_checked_in_this_audit",
+      "verification_detail": {
+        "level": "live_text_checked",
+        "review_date": "2026-12-05",
+        "scope": "Compared question and answer with retrieved primary Quran or hadith text."
+      },
+      "evidence": {
+        "label": "Primary Quran or hadith reference",
+        "url": "https://sunnah.com/bukhari:2645"
       }
     }
   ]
