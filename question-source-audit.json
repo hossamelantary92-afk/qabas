@@ -11,7 +11,7 @@
     "places_editorial_curation": "2026-12-04: reduced places from 66 to 50 by removing repeated landmarks, redundant geography and less recognizable entries; retained historical Andalusian and selected non-Arab Islamic heritage. Difficulty rebalanced to 20/20/10 by editorial estimate. Removed IDs: l08, l10, l14, l18, l24, l31, l32, l36, l42, l44, l46, l51, l53, l56, l58, l63. No new independent source verification claimed. Six further substitutions prioritize historical significance and Arab heritage while retaining 50 questions.",
     "ramadan_editorial_curation": "First pass: five redundant or low-information prompts replaced with practical questions; 65 active Ramadan questions retained. Independent source checks pending. Added 15 questions and rebalanced difficulty to 32/32/16; independent text checks pending.",
     "quotes_editorial_curation": "First reconstruction pass: replaced 12 weak, repetitive, ambiguous or off-format questions with Quranic quotations from a wider range of prophets; independent passage verification pending. Added eight companion quotations with direct Arabic text checks. Added seven verified companion questions; final curation and level balancing pending. Replaced ten Quran prompts with five companion and five scholar prompts; difficulty balanced 32/32/16. Six replacement references pending direct check.",
-    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections."
+    "correct_editorial_curation": "First reconstruction pass: replaced 14 low-value questions with ethics and belief questions; 65 questions retained; independent passage verification pending. Second pass: eight prayer and purification questions replaced with source-checked practical corrections. Third pass: six practical corrections on Hajj, zakat and voluntary fasting; source excerpts checked."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -1587,15 +1587,15 @@
       "category": "correct",
       "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "ترتيب الشهور الهجرية؛ https://quran.com/2/185؛ https://www.timeanddate.com/calendar/islamic-calendar.html",
+      "source": "القرآن الكريم، 3/97؛ https://quran.com/3/97",
       "evidence": {
-        "url": "https://www.timeanddate.com/calendar/islamic-calendar.html",
-        "label": "Specific original or official reference supporting the question's narrow claim"
+        "url": "https://quran.com/3/97",
+        "label": "Retrieved source excerpt or translation supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Focused batch source check"
+        "review_date": "2026-12-04",
+        "scope": "Source excerpt or translation checked; editorial difficulty and distractors."
       }
     },
     {
@@ -2326,15 +2326,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "ترتيب شهور التقويم الهجري؛ https://quran.com/2/185؛ https://www.timeanddate.com/calendar/islamic-calendar.html",
+      "source": "القرآن الكريم، 9/60؛ https://quran.com/9/60",
       "evidence": {
-        "url": "https://www.timeanddate.com/calendar/islamic-calendar.html",
-        "label": "Specific original or official reference supporting the question's narrow claim"
+        "url": "https://quran.com/9/60",
+        "label": "Retrieved source excerpt or translation supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
-        "review_date": "2026-11-11",
-        "note": "Focused batch source check"
+        "review_date": "2026-12-04",
+        "scope": "Source excerpt or translation checked; editorial difficulty and distractors."
       }
     },
     {
@@ -2342,18 +2342,15 @@
       "category": "correct",
       "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "إسلام ويب، دليل الحج، ترتيب المناسك؛ https://gcp.islamweb.net/ar/hajj/",
+      "source": "صحيح البخاري، حديث 1447؛ https://sunnah.com/bukhari:1447",
       "evidence": {
-        "url": "https://gcp.islamweb.net/ar/hajj/",
-        "label": "إسلام ويب، دليل الحج، ترتيب المناسك",
-        "additional_urls": [
-          "https://sunnah.com/muslim:1218"
-        ]
+        "url": "https://sunnah.com/bukhari:1447",
+        "label": "Retrieved source excerpt or translation supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Question and answer compared with retrieved source excerpt; Hajj calendar and Duha timing supported by secondary fiqh guidance, Monday/Thursday fasting supported by indexed Tirmidhi 745 narration. Distractors and difficulty not independently reviewed."
+        "scope": "Source excerpt or translation checked; editorial difficulty and distractors."
       }
     },
     {
@@ -3776,17 +3773,17 @@
     {
       "id": "x25",
       "category": "correct",
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة النحل، الآية 68؛ https://quran.com/16/68",
+      "source": "صحيح البخاري، حديث 1975؛ https://sunnah.com/bukhari:1975",
       "evidence": {
-        "label": "Quran 16/68 — source mapped and answer checked in 2026-11-11 editorial audit",
-        "url": "https://quran.com/16/68"
+        "url": "https://sunnah.com/bukhari:1975",
+        "label": "Retrieved source excerpt or translation supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Source excerpt or translation checked; editorial difficulty and distractors."
       }
     },
     {
@@ -4501,17 +4498,17 @@
     {
       "id": "x29",
       "category": "correct",
-      "difficulty": 3,
+      "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة مريم، الآية 53؛ https://quran.com/19/53",
+      "source": "القرآن الكريم، 22/37؛ https://quran.com/22/37",
       "evidence": {
-        "label": "Quran 19/53 — source mapped and answer checked in 2026-11-11 editorial audit",
-        "url": "https://quran.com/19/53"
+        "url": "https://quran.com/22/37",
+        "label": "Retrieved source excerpt or translation supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Compared with actual uploaded quran.json verse excerpts and surah metadata; negative name claims screened across cited surah, edition authentication and distractors not independently verified."
+        "scope": "Source excerpt or translation checked; editorial difficulty and distractors."
       }
     },
     {
@@ -7382,15 +7379,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة غافر، الآية 1؛ https://quran.com/40/1",
+      "source": "القرآن الكريم، 2/197؛ https://quran.com/2/197",
       "evidence": {
-        "label": "40:1 confirms the opening letters Ha Mim.",
-        "url": "https://quran.com/40/1"
+        "url": "https://quran.com/2/197",
+        "label": "Retrieved source excerpt or translation supports correction"
       },
       "verification_detail": {
         "level": "live_text_checked",
         "review_date": "2026-12-04",
-        "scope": "Cited Arabic verse, question, answer and existing distractors checked."
+        "scope": "Source excerpt or translation checked; editorial difficulty and distractors."
       }
     },
     {
