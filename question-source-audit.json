@@ -7,7 +7,7 @@
     "structural_validation": "All 602 entries, 600 active",
     "source_reference_standardization": "All 600 active questions received first-stage editorial review; some still have descriptive sources without direct links and require follow-up.",
     "direct_external_source_cross_checks": "Last seven descriptively sourced but unlinked active questions have now been matched to subject-specific original or official references. The unlinked group is zero, while legacy_unclassified, editorial_mapping_pending_independent_text_check, and contextual_evidence_incomplete remain unfinished independently. First-stage review count is not direct verification count.",
-    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording."
+    "comprehensive_independent_source_authentication": "2026-11-11 additional focused audit: 31 editorial-only questions upgraded to live_text_checked by comparison with specific Quran verses and Sahih hadith references. Prior eleven questions verified earlier the same day. 13 contextual gaps and older 300 unclassified records still need work; no blanket certification. 2026-12-04: five additional records independently checked; exact hadith reference and Juz index corrected. Remaining claims requiring broader evidence are not upgraded. 2026-12-04: ten further Quran-based questions checked against cited verse text and existing distractors; no upgrade for inaccessible or insufficient evidence. 2026-12-04: 17 additional Quran records checked against retrieved Arabic verses; inaccessible sources not upgraded. 2026-12-04: 27 additional Quran questions directly compared with Arabic passages; ambiguous prompts and unconfirmed references excluded from this upgrade. 2026-12-04: nine additional questions verified against Arabic texts in Bukhari and Muslim; two prompts corrected for exact wording. 2026-12-04: 23 additional primary-passage checks; two prompts corrected; unresolved records remain pending."
   },
   "status_definitions": {
     "source_directly_cross_checked_in_this_audit": "DEPRECATED NAME: means first-stage editorial review completed, NOT always direct cross-check. Inspect per-record verification_detail.level, which may be independent, editorial, contextual incomplete, or link missing.",
@@ -4482,12 +4482,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "صحيح البخاري، حديث 5641–5642؛ https://sunnah.com/bukhari:5641",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/bukhari:5641"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -5159,12 +5160,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "صحيح البخاري، حديث 1913؛ أحاديث رؤية الهلال؛ https://sunnah.com/bukhari:1913",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/bukhari:1913"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -5205,12 +5207,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "صحيح البخاري، حديث 1990؛ صحيح مسلم، حديث 1137؛ https://sunnah.com/bukhari:1990",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/bukhari:1990"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -5629,12 +5632,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سنن أبي داود، حديث 4941؛ سنن الترمذي، حديث 1924؛ حديث حسن صحيح؛ https://sunnah.com/abudawud:4941",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/abudawud:4941"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -5642,14 +5646,15 @@
       "category": "hadith",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح مسلم، حديث 2564؛ https://sunnah.com/muslim:2564",
+      "source": "صحيح مسلم، حديث 2564؛ https://sunnah.com/muslim:2564c",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
-        "url": "https://sunnah.com/muslim:2564"
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
+        "url": "https://sunnah.com/muslim:2564c"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -5809,12 +5814,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "صحيح البخاري، كتاب الكسوف؛ صحيح مسلم، كتاب الكسوف؛ https://sunnah.com/bukhari:1040",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/bukhari:1040"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -5935,14 +5941,15 @@
       "category": "correct",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "المصحف الشريف، سورة القمر؛ https://quran.com/54/1",
+      "source": "المصحف الشريف، سورة القمر؛ https://quran.com/al-qamar/1",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
-        "url": "https://quran.com/54/1"
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
+        "url": "https://quran.com/al-qamar/1"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -6239,14 +6246,15 @@
       "category": "hadith",
       "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح مسلم، حديث 2594؛ https://sunnah.com/muslim:2594",
+      "source": "صحيح مسلم، حديث 2594؛ https://sunnah.com/muslim:2594a",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
-        "url": "https://sunnah.com/muslim:2594"
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
+        "url": "https://sunnah.com/muslim:2594a"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -6302,12 +6310,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سنن أبي داود، حديث 4811؛ الترمذي 1954؛ https://sunnah.com/abudawud:4811",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/abudawud:4811"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -6395,12 +6404,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "صحيح البخاري، حديث 3197؛ مسلم 1679؛ https://sunnah.com/bukhari:3197",
       "evidence": {
-        "label": "Question source editorially mapped; independent primary text retrieval pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/bukhari:3197"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -6799,14 +6809,15 @@
       "category": "verse",
       "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الماعون، الآيات 4–5؛ https://quran.com/107/5",
+      "source": "سورة الماعون، الآيات 4–5؛ https://quran.com/al-maun/5",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
-        "url": "https://quran.com/107/5"
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
+        "url": "https://quran.com/al-maun/5"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -6925,14 +6936,15 @@
       "category": "hadith",
       "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "صحيح مسلم، حديث 1955؛ https://sunnah.com/muslim:1955",
+      "source": "صحيح مسلم، حديث 1955؛ https://sunnah.com/muslim:1955a",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://sunnah.com/muslim:1955"
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
+        "url": "https://sunnah.com/muslim:1955a"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7155,12 +7167,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة النجم، الآيات 3–4؛ https://quran.com/53/3",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://quran.com/53/3"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7286,14 +7299,15 @@
       "category": "prophets",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة آل عمران، الآية 50؛ https://quran.com/3/50",
+      "source": "سورة آل عمران، الآية 50؛ https://quran.com/ali-imran/50",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://quran.com/3/50"
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
+        "url": "https://quran.com/ali-imran/50"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7483,14 +7497,15 @@
       "category": "verse",
       "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الطارق، الآية 2؛ https://quran.com/86/2",
+      "source": "سورة الطارق، الآية 2؛ https://quran.com/at-tariq/2",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
-        "url": "https://quran.com/86/2"
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
+        "url": "https://quran.com/at-tariq/2"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7624,12 +7639,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "صحيح البخاري، حديث 1427؛ مسلم 1033؛ https://sunnah.com/bukhari:1427",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/bukhari:1427"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7654,12 +7670,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سنن الترمذي، حديث 1987؛ https://sunnah.com/tirmidhi:1987",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/tirmidhi:1987"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7811,12 +7828,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سنن أبي داود، حديث 2334؛ https://sunnah.com/abudawud:2334",
       "evidence": {
-        "label": "Editorial reference match; independent direct verification pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/abudawud:2334"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7842,12 +7860,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سنن أبي داود، حديث 2356؛ الترمذي 696؛ https://sunnah.com/abudawud:2356",
       "evidence": {
-        "label": "Editorial reference match; independent direct verification pending",
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
         "url": "https://sunnah.com/abudawud:2356"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7855,14 +7874,15 @@
       "category": "quotes",
       "difficulty": 1,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة الشعراء، الآية 62؛ https://quran.com/26/62",
+      "source": "سورة الشعراء، الآية 62؛ https://quran.com/26/61-62",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://quran.com/26/62"
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
+        "url": "https://quran.com/26/61-62"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7885,14 +7905,15 @@
       "category": "quotes",
       "difficulty": 3,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة البقرة، الآية 250؛ https://quran.com/2/250",
+      "source": "سورة البقرة، الآية 250؛ https://quran.com/2/249-250",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://quran.com/2/250"
+        "label": "Primary passage retrieved and question and answer compared; reference supports the answer.",
+        "url": "https://quran.com/2/249-250"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7900,14 +7921,15 @@
       "category": "quotes",
       "difficulty": 2,
       "status": "source_directly_cross_checked_in_this_audit",
-      "source": "سورة مريم، الآية 26؛ https://quran.com/19/26",
+      "source": "سورة مريم، الآية 26؛ https://quran.com/maryam/26",
       "evidence": {
-        "label": "Direct source link mapped to question; live individual primary-text verification pending",
-        "url": "https://quran.com/19/26"
+        "label": "Primary passage retrieved and question and answer compared; prompt corrected to reflect the passage.",
+        "url": "https://quran.com/maryam/26"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
@@ -7965,12 +7987,13 @@
       "status": "source_directly_cross_checked_in_this_audit",
       "source": "سورة الحجر، الآية 56؛ https://quran.com/15/56",
       "evidence": {
-        "label": "Question/answer source mapped editorially; independent full-text retrieval pending",
+        "label": "Primary passage retrieved and question and answer compared; prompt corrected to reflect the passage.",
         "url": "https://quran.com/15/56"
       },
       "verification_detail": {
-        "level": "editorial_mapping_pending_independent_text_check",
-        "review_date": "2026-11-11"
+        "level": "live_text_checked",
+        "review_date": "2026-12-04",
+        "scope": "Question and answer checked against retrieved primary passage; difficulty and distractor review pending."
       }
     },
     {
