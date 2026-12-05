@@ -8,7 +8,7 @@ vm.runInContext(code.slice(0,cut)+'\nrender=()=>{};notify=()=>{};',context);
 let passed=0,failed=0;
 function test(name,source){try{assert.equal(vm.runInContext(source,context),true);console.log('PASS '+name);passed++}catch(e){console.error('FAIL '+name+': '+e.message);failed++}}
 const setup=(game,multi=false,level=0)=>`setupKind='${multi?'tournament':'free'}';multiEnabled=${multi};config={mode:'individual',players:${multi?'["A","B","C"]':'[""]'},topics:TOPICS.map(t=>t[0]),games:['${game}'],rounds:5,level:${level}};initSession(buildQueue(),config.players);`;
-test('active bank unique', 'ACTIVE_Q.length===1109&&new Set(ACTIVE_Q.map(q=>q.id)).size===ACTIVE_Q.length');
+test('active bank unique', 'ACTIVE_Q.length===1098&&new Set(ACTIVE_Q.map(q=>q.id)).size===ACTIVE_Q.length');
 for(const game of ['quiz','guess','flash','speed','risk','steal'])test(game+' free queue',setup(game)+'session.queue.length===5&&new Set(session.usedIds).size===5');
 test('mixed tournament fairness',setup('quiz',true)+'config.games=TOURNAMENT_GAMES.map(g=>g[0]);initSession(buildQueue(),config.players);session.queue.length===16&&new Set(session.usedIds).size===16&&[0,1,2].every(i=>session.queue.filter(t=>!t.golden&&t.player===i).length===5)');
 test('difficulty filter',setup('quiz',true,2)+'session.queue.every(t=>lookup(t.q).level===2)');
@@ -32,12 +32,13 @@ test('new sections within agreed limits', '["history","aqeedah","ethics"].every(
 for(const topic of ['history','aqeedah','ethics'])for(const game of ['quiz','guess','flash','speed','risk','steal'])test(topic+' '+game+' isolated free queue',setup(game)+'config.topics=["'+topic+'"];var isolated=buildQueue();isolated.length===5&&new Set(isolated.map(t=>t.q)).size===5&&isolated.every(t=>lookup(t.q).topic===" '+topic+'".trim())');
 console.log("BANK COVERAGE",vm.runInContext('JSON.stringify({active:ACTIVE_Q.length,validQuiz:ACTIVE_Q.filter(hasQuizChoices).length,validGuess:ACTIVE_Q.filter(hasGuessClues).length})',context));
 test('curated fiqh count', 'ACTIVE_Q.filter(q=>q.topic==="fiqh").length===66');
-test('curated quotes count', 'ACTIVE_Q.filter(q=>q.topic==="quotes").length===89');
+test('curated quotes count', 'ACTIVE_Q.filter(q=>q.topic==="quotes").length===87');
 test('curated companions count', 'ACTIVE_Q.filter(q=>q.topic==="companions").length===119');
-test('curated correction count', 'ACTIVE_Q.filter(q=>q.topic==="correct").length===75');
-test('curated ramadan count', 'ACTIVE_Q.filter(q=>q.topic==="ramadan").length===79');
+test('curated correction count', 'ACTIVE_Q.filter(q=>q.topic==="correct").length===70');
+test('curated ramadan count', 'ACTIVE_Q.filter(q=>q.topic==="ramadan").length===78');
 test('curated prophets count', 'ACTIVE_Q.filter(q=>q.topic==="prophets").length===129');
-test('curated general count', 'ACTIVE_Q.filter(q=>q.topic==="general").length===107');
+test('curated general count', 'ACTIVE_Q.filter(q=>q.topic==="general").length===104');
 test('curated seerah count', 'ACTIVE_Q.filter(q=>q.topic==="seerah").length===71');
 test('curated places count', 'ACTIVE_Q.filter(q=>q.topic==="places").length===44');
+test('semantic duplicate removals', '!ACTIVE_Q.some(q=>["q02","q73","x09","x71","g93","g76","x57","x36","x38","r63","g20"].includes(q.id))');
 console.log(passed+' passed, '+failed+' failed');if(failed)process.exitCode=1;
