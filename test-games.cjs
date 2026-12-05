@@ -8,7 +8,7 @@ vm.runInContext(code.slice(0,cut)+'\nrender=()=>{};notify=()=>{};',context);
 let passed=0,failed=0;
 function test(name,source){try{assert.equal(vm.runInContext(source,context),true);console.log('PASS '+name);passed++}catch(e){console.error('FAIL '+name+': '+e.message);failed++}}
 const setup=(game,multi=false,level=0)=>`setupKind='${multi?'tournament':'free'}';multiEnabled=${multi};config={mode:'individual',players:${multi?'["A","B","C"]':'[""]'},topics:TOPICS.map(t=>t[0]),games:['${game}'],rounds:5,level:${level}};initSession(buildQueue(),config.players);`;
-test('active bank unique', 'ACTIVE_Q.length===1148&&new Set(ACTIVE_Q.map(q=>q.id)).size===ACTIVE_Q.length');
+test('active bank unique', 'ACTIVE_Q.length===1163&&new Set(ACTIVE_Q.map(q=>q.id)).size===ACTIVE_Q.length');
 for(const game of ['quiz','guess','flash','speed','risk','steal'])test(game+' free queue',setup(game)+'session.queue.length===5&&new Set(session.usedIds).size===5');
 test('mixed tournament fairness',setup('quiz',true)+'config.games=TOURNAMENT_GAMES.map(g=>g[0]);initSession(buildQueue(),config.players);session.queue.length===16&&new Set(session.usedIds).size===16&&[0,1,2].every(i=>session.queue.filter(t=>!t.golden&&t.player===i).length===5)');
 test('difficulty filter',setup('quiz',true,2)+'session.queue.every(t=>lookup(t.q).level===2)');
@@ -23,4 +23,5 @@ test('speed clock elapsed',setup('speed')+'session.running=true;session.speedDea
 test('speed expiry blocks scoring',setup('speed')+'session.running=true;session.revealed=true;session.speedDeadline=Date.now()-1;act("speed-mark","",{dataset:{points:"10"}});session.speedCorrect===0&&session.remaining===0');
 test('session restoration',setup('flash')+'act("flash-flip","",{});var saved=load();saved.revealed&&saved.index===0&&saved.usedIds.length===5');
 test('skip guards',setup('steal',true)+'act("skip","",{});session.index===0');
+test('history section', 'ACTIVE_Q.filter(q=>q.topic==="history").length===15&&ACTIVE_Q.filter(q=>q.topic==="history").every(q=>hasQuizChoices(q)&&hasGuessClues(q))');
 console.log(passed+' passed, '+failed+' failed');if(failed)process.exitCode=1;
