@@ -1,0 +1,26 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const code=fs.readFileSync(__dirname+'/app.js','utf8');
+const cut=code.indexOf("document.addEventListener('click'");
+assert.ok(cut>0);
+const data=new Map();
+const context=vm.createContext({console,localStorage:{getItem:k=>data.get(k)||null,setItem:(k,v)=>data.set(k,v)},setInterval:()=>1,clearInterval(){},setTimeout:()=>1,clearTimeout(){}});
+vm.runInContext(code.slice(0,cut)+'\nrender=()=>{};notify=()=>{};',context);
+let passed=0,failed=0;
+function test(name,source){try{assert.equal(vm.runInContext(source,context),true);console.log('PASS '+name);passed++}catch(e){console.error('FAIL '+name+': '+e.message);failed++}}
+const setup=(game,multi=false,level=0)=>`setupKind='${multi?'tournament':'free'}';multiEnabled=${multi};config={mode:'individual',players:${multi?'["A","B","C"]':'[""]'},topics:TOPICS.map(t=>t[0]),games:['${game}'],rounds:5,level:${level}};initSession(buildQueue(),config.players);`;
+test('active bank unique', 'ACTIVE_Q.length===1148&&new Set(ACTIVE_Q.map(q=>q.id)).size===ACTIVE_Q.length');
+for(const game of ['quiz','guess','flash','speed','risk','steal'])test(game+' free queue',setup(game)+'session.queue.length===5&&new Set(session.usedIds).size===5');
+test('mixed tournament fairness',setup('quiz',true)+'config.games=TOURNAMENT_GAMES.map(g=>g[0]);initSession(buildQueue(),config.players);session.queue.length===16&&new Set(session.usedIds).size===16&&[0,1,2].every(i=>session.queue.filter(t=>!t.golden&&t.player===i).length===5)');
+test('difficulty filter',setup('quiz',true,2)+'session.queue.every(t=>lookup(t.q).level===2)');
+test('quiz choice persistence and scoring',setup('quiz',true)+'var q=lookup(current().q),c=getChoices(q),i=c.indexOf(q.answer);act("choose",String(i),{});act("choose",String(i),{});JSON.stringify(c)===JSON.stringify(getChoices(q))&&session.scores[0]===10&&load().answered');
+test('flash flip and recall',setup('flash')+'act("flash-flip","",{});var first=session.revealed;act("flash-flip","",{});var second=!session.revealed;act("flash-flip","",{});act("free-mark","yes",{});first&&second&&session.index===1&&session.freeResults[0].correct');
+test('guess clue limit',setup('guess')+'act("hint","",{});act("hint","",{});act("hint","",{});session.clues===3&&hasGuessClues(lookup(current().q))');
+test('risk reward',setup('risk',true)+'act("select-level","3",{});act("reveal","",{});record(20);var rejected=session.index===0;record(30);rejected&&session.scores[0]===30&&session.index===1');
+test('steal retry',setup('steal',true)+'act("steal-claim","0",{});act("steal-wrong","",{});act("steal-claim","0",{});var excluded=current().claimant===null&&!session.revealed;act("steal-claim","1",{});act("steal-correct","",{});act("steal-correct","",{});excluded&&session.scores[1]===10&&session.answered');
+test('golden round',setup('quiz',true)+'session.index=session.queue.length-1;act("steal-claim","2",{});act("steal-correct","",{});session.scores[2]===40');
+test('tie eligibility',setup('quiz',true)+'session.finished=true;view="board";session.scores=[10,10,0];act("tie","",{});JSON.stringify(eligibleClaimPlayers(current()))==="[0,1]"');
+test('speed clock elapsed',setup('speed')+'session.running=true;session.speedDeadline=61000;syncSpeedTime(1200);session.remaining===60&&session.speedMs===59800&&(syncSpeedTime(61001),session.remaining===0)');
+test('speed expiry blocks scoring',setup('speed')+'session.running=true;session.revealed=true;session.speedDeadline=Date.now()-1;act("speed-mark","",{dataset:{points:"10"}});session.speedCorrect===0&&session.remaining===0');
+test('session restoration',setup('flash')+'act("flash-flip","",{});var saved=load();saved.revealed&&saved.index===0&&saved.usedIds.length===5');
+test('skip guards',setup('steal',true)+'act("skip","",{});session.index===0');
+console.log(passed+' passed, '+failed+' failed');if(failed)process.exitCode=1;
