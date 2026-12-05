@@ -325,7 +325,22 @@ select:focus-visible,summary:focus-visible,[role="button"]:focus-visible{outline
 .game-grid.q-home-games>.q-tile .q-framed-icon::before,.q-setup-v2 .q-game-grid .q-game-card .q-game-icon::before{position:absolute;inset:0;width:100%;height:100%;display:block;grid-area:auto;background-position:center;background-repeat:no-repeat;background-size:84% 84%;filter:none}
 .game-grid.q-home-games>.q-tile,.q-setup-v2 .q-game-grid .q-game-card{gap:9px}
 @media(max-width:700px){.game-grid.q-home-games>.q-tile .q-framed-icon,.q-setup-v2 .q-game-grid .q-game-card .q-game-icon{width:54px;height:54px;border-radius:15px}}
-</style></head><body><div id="app" class="app"></div><div id="toast" class="toast hide" role="status" aria-live="polite"></div><script type="module" src="./app.js?v=20261205-162"></script><script>
+</style><style id="q-play-v163">
+.q-play-v2 .q-play-status{display:flex;flex-wrap:wrap;gap:7px;padding:9px;background:#102f26;border:1px solid #486348;border-radius:15px;margin:0 0 12px}
+.q-play-stat{flex:1 1 58px;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:5px 6px;background:#173b2f;border-radius:9px;text-align:center}
+.q-play-stat span,.q-play-info span{font-size:11px;line-height:1.4;color:#aec5b5}.q-play-stat strong{font-size:14px;line-height:1.5;color:#f0d59c;overflow-wrap:anywhere}.q-play-stat.q-stat-player{flex:1.5 1 90px}
+.q-play-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#486348;border:1px solid #486348;border-radius:13px;overflow:hidden;margin-bottom:12px}
+.q-play-info>div{background:#15372b;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:3px;padding:8px 6px;min-width:0}.q-play-info strong{font-size:15px;color:#efd69b;overflow-wrap:anywhere;line-height:1.5}
+.q-play-v2 .question-card{margin:0 0 12px;padding:24px 18px}.q-play-v2 .question-card h2{font-size:clamp(24px,5.8vw,32px);line-height:1.6}.q-play-v2 .q-quiz-answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0}
+.q-play-v2 .q-quiz-answers .answer{display:flex;flex-direction:row;text-align:right;align-items:center;min-width:0;min-height:68px;padding:10px;gap:7px;line-height:1.5;white-space:normal;overflow-wrap:anywhere;height:100%}.q-play-v2 .q-quiz-answers .answer span{flex:1;min-width:0;overflow-wrap:anywhere}.q-play-v2 .q-quiz-answers .answer b{flex:none;min-width:23px}
+.q-clues{display:grid;gap:8px}.q-clue{display:flex;gap:10px;align-items:flex-start;padding:12px;background:#173c2f;border:1px solid #597450;border-radius:13px}.q-clue-num{flex:none;width:27px;height:27px;display:grid;place-items:center;border-radius:8px;background:#304d32;color:#efd69b;font-weight:700}.q-clue>div{flex:1;min-width:0;line-height:1.6}.q-clue strong{color:#e5cb92;font-size:12px}.q-clue p{margin:3px 0 0;font-size:15px;overflow-wrap:anywhere}.q-clue-locked{align-items:center;opacity:.67;font-size:13px;color:#bed0c1}
+.q-play-v2 .flash{min-height:160px;display:flex;flex-direction:column;justify-content:center;gap:8px}.q-play-v2 .flash small:last-child{font-size:12px;opacity:.85}.q-play-v2 .q-flash-explain p{margin:0}
+.q-play-v2 .control-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.q-play-v2 .control-row .btn{flex:1;min-width:0;min-height:48px;white-space:normal;line-height:1.5}
+.q-play-secondary{display:flex;justify-content:center;margin-top:10px}.q-play-secondary .btn{min-height:44px;background:transparent;border-color:#476653;color:#b8cdbf;font-size:13px;width:100%}
+.q-play-v2 .game-select{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.q-play-v2 .game-select button{min-height:48px;white-space:normal;overflow-wrap:anywhere}.q-play-v2 .q-risk-levels{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:700px){.q-play-v2 .question-card{padding:20px 12px}.q-play-v2 .question-card h2{font-size:25px}.q-play-stat strong{font-size:13px}.q-play-info strong{font-size:14px}.q-play-v2 .q-quiz-answers .answer{font-size:14px;padding:9px 7px;min-height:64px}.q-play-v2 .control-row .btn{font-size:14px}.q-play-v2 .q-risk-levels button{font-size:13px}}
+@media(max-width:360px){.q-play-v2 .q-quiz-answers{grid-template-columns:1fr}.q-play-v2 .q-play-stat{flex-basis:65px}}
+</style></head><body><div id="app" class="app"></div><div id="toast" class="toast hide" role="status" aria-live="polite"></div><script type="module" src="./app.js?v=20261205-163"></script><script>
 window.addEventListener('load',function(){
   var root=document.getElementById('app');
   if(root&&!root.querySelector('.top')){
